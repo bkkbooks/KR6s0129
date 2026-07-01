@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0129/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 注進法相宗章疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2181.xml
+    old_id: T55n2181
+hash: sha256:9c0d926e0c7ca46bc6fe90f67127f0f76506eff31b6073d8020f017892183fd6

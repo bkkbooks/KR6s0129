@@ -1,0 +1,1767 @@
+canonical_identifier: bkk:krp/KR6s0129/bkk/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR6s0129_T_001-1140b18, ed: T, 'n': 1140b18}
+  - {type: line-break, offset: 0, content: '', id: KR6s0129_T_001-1140b19, ed: T, 'n': 1140b19}
+  - {type: xml-element, offset: 0, content: '', id: KR6s0129_T_001-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
+  - {type: xml-element, offset: 3, content: '', id: KR6s0129_T_001-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
+  - {type: line-break, offset: 3, content: '', id: KR6s0129_T_001-1140b20, ed: T, 'n': 1140b20}
+  - {type: xml-element, offset: 3, content: '', id: KR6s0129_T_001-bkkxmlele3, name: list, role: open, attrs: {rend: no-marker}}
+  - {type: xml-element, offset: 3, content: '', id: itemT55p1140b2001, name: item, role: open, attrs: {'xml:id': itemT55p1140b2001}}
+  - {type: xml-element, offset: 12, content: '', id: KR6s0129_T_001-bkkxmlele4, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 17, content: '', id: KR6s0129_T_001-bkkxmlele5, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 17, content: 　, id: KR6s0129_T_001-bkkind1}
+  - {type: xml-element, offset: 21, content: '', id: itemT55p1140b2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2001}}
+  - {type: line-break, offset: 21, content: '', id: KR6s0129_T_001-1140b21, ed: T, 'n': 1140b21}
+  - {type: xml-element, offset: 21, content: '', id: itemT55p1140b2101, name: item, role: open, attrs: {'xml:id': itemT55p1140b2101}}
+  - {type: indent, offset: 27, content: 　, id: KR6s0129_T_001-bkkind2}
+  - {type: xml-element, offset: 29, content: '', id: itemT55p1140b2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2101}}
+  - {type: line-break, offset: 29, content: '', id: KR6s0129_T_001-1140b22, ed: T, 'n': 1140b22}
+  - {type: xml-element, offset: 29, content: '', id: itemT55p1140b2201, name: item, role: open, attrs: {'xml:id': itemT55p1140b2201}}
+  - {type: variant, offset: 32, length: 2, content: 為二, 甲: 二}
+  - {type: indent, offset: 37, content: 　, id: KR6s0129_T_001-bkkind3}
+  - {type: xml-element, offset: 39, content: '', id: itemT55p1140b2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2201}}
+  - {type: line-break, offset: 39, content: '', id: KR6s0129_T_001-1140b23, ed: T, 'n': 1140b23}
+  - {type: xml-element, offset: 39, content: '', id: itemT55p1140b2301, name: item, role: open, attrs: {'xml:id': itemT55p1140b2301}}
+  - {type: indent, offset: 45, content: 　, id: KR6s0129_T_001-bkkind4}
+  - {type: xml-element, offset: 47, content: '', id: itemT55p1140b2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2301}}
+  - {type: line-break, offset: 47, content: '', id: KR6s0129_T_001-1140b24, ed: T, 'n': 1140b24}
+  - {type: xml-element, offset: 47, content: '', id: itemT55p1140b2401, name: item, role: open, attrs: {'xml:id': itemT55p1140b2401}}
+  - {type: indent, offset: 53, content: 　, id: KR6s0129_T_001-bkkind5}
+  - {type: xml-element, offset: 55, content: '', id: itemT55p1140b2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2401}}
+  - {type: line-break, offset: 55, content: '', id: KR6s0129_T_001-1140b25, ed: T, 'n': 1140b25}
+  - {type: xml-element, offset: 55, content: '', id: itemT55p1140b2501, name: item, role: open, attrs: {'xml:id': itemT55p1140b2501}}
+  - {type: xml-element, offset: 61, content: '', id: KR6s0129_T_001-bkkxmlele6, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 61, length: 8, content: 釋玄贊本末合八卷, 甲: ''}
+  - {type: xml-element, offset: 69, content: '', id: KR6s0129_T_001-bkkxmlele7, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 69, content: 　, id: KR6s0129_T_001-bkkind6}
+  - {type: substitution, offset: 69, original: 樸, replacement: 朴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3880}}
+  - {type: variant, offset: 70, length: 2, content: 楊寺, 甲: 陽}
+  - {type: xml-element, offset: 74, content: '', id: itemT55p1140b2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2501}}
+  - {type: line-break, offset: 74, content: '', id: KR6s0129_T_001-1140b26, ed: T, 'n': 1140b26}
+  - {type: xml-element, offset: 74, content: '', id: itemT55p1140b2601, name: item, role: open, attrs: {'xml:id': itemT55p1140b2601}}
+  - {type: indent, offset: 81, content: 　, id: KR6s0129_T_001-bkkind7}
+  - {type: xml-element, offset: 83, content: '', id: itemT55p1140b2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2601}}
+  - {type: line-break, offset: 83, content: '', id: KR6s0129_T_001-1140b27, ed: T, 'n': 1140b27}
+  - {type: xml-element, offset: 83, content: '', id: itemT55p1140b2701, name: item, role: open, attrs: {'xml:id': itemT55p1140b2701}}
+  - {type: indent, offset: 90, content: 　, id: KR6s0129_T_001-bkkind8}
+  - {type: variant, offset: 96, length: 2, content: 複撰, 甲: 復}
+  - {type: substitution, offset: 96, original: 複, replacement: 復, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3873}}
+  - {type: xml-element, offset: 98, content: '', id: itemT55p1140b2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2701}}
+  - {type: line-break, offset: 98, content: '', id: KR6s0129_T_001-1140b28, ed: T, 'n': 1140b28}
+  - {type: xml-element, offset: 98, content: '', id: itemT55p1140b2801, name: item, role: open, attrs: {'xml:id': itemT55p1140b2801}}
+  - {type: indent, offset: 104, content: 　, id: KR6s0129_T_001-bkkind9}
+  - {type: variant, offset: 105, length: 1, content: 證, 甲: 澄}
+  - {type: xml-element, offset: 107, content: '', id: itemT55p1140b2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2801}}
+  - {type: line-break, offset: 107, content: '', id: KR6s0129_T_001-1140b29, ed: T, 'n': 1140b29}
+  - {type: xml-element, offset: 107, content: '', id: itemT55p1140b2901, name: item, role: open, attrs: {'xml:id': itemT55p1140b2901}}
+  - {type: xml-element, offset: 114, content: '', id: KR6s0129_T_001-bkkxmlele8, name: note, role: open, attrs: {place: inline}}
+  - {type: substitution, offset: 115, original: 廿, replacement: 草, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3861}}
+  - {type: xml-element, offset: 118, content: '', id: KR6s0129_T_001-bkkxmlele9, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 118, content: 　, id: KR6s0129_T_001-bkkind10}
+  - {type: xml-element, offset: 120, content: '', id: itemT55p1140b2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1140b2901}}
+  - {type: page-break, offset: 120, content: '', id: KR6s0129_T_001-1140c, 'n': 1140c, ed: T, source_xml_id: T55.2181.1140c}
+  - {type: line-break, offset: 120, content: '', id: KR6s0129_T_001-1140c01, ed: T, 'n': 1140c01}
+  - {type: xml-element, offset: 120, content: '', id: itemT55p1140c0101, name: item, role: open, attrs: {'xml:id': itemT55p1140c0101}}
+  - {type: variant, offset: 122, length: 1, content: 辨, 甲: 辨闍}
+  - {type: indent, offset: 126, content: 　, id: KR6s0129_T_001-bkkind11}
+  - {type: xml-element, offset: 128, content: '', id: itemT55p1140c0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0101}}
+  - {type: line-break, offset: 128, content: '', id: KR6s0129_T_001-1140c02, ed: T, 'n': 1140c02}
+  - {type: xml-element, offset: 128, content: '', id: itemT55p1140c0201, name: item, role: open, attrs: {'xml:id': itemT55p1140c0201}}
+  - {type: xml-element, offset: 135, content: '', id: KR6s0129_T_001-bkkxmlele10, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 138, content: '', id: KR6s0129_T_001-bkkxmlele11, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 138, content: 　, id: KR6s0129_T_001-bkkind12}
+  - {type: variant, offset: 143, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 144, content: '', id: itemT55p1140c0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0201}}
+  - {type: line-break, offset: 144, content: '', id: KR6s0129_T_001-1140c03, ed: T, 'n': 1140c03}
+  - {type: xml-element, offset: 144, content: '', id: itemT55p1140c0301, name: item, role: open, attrs: {'xml:id': itemT55p1140c0301}}
+  - {type: indent, offset: 151, content: 　, id: KR6s0129_T_001-bkkind13}
+  - {type: xml-element, offset: 153, content: '', id: itemT55p1140c0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0301}}
+  - {type: line-break, offset: 153, content: '', id: KR6s0129_T_001-1140c04, ed: T, 'n': 1140c04}
+  - {type: xml-element, offset: 153, content: '', id: itemT55p1140c0401, name: item, role: open, attrs: {'xml:id': itemT55p1140c0401}}
+  - {type: xml-element, offset: 159, content: '', id: KR6s0129_T_001-bkkxmlele12, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 162, content: '', id: KR6s0129_T_001-bkkxmlele13, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 162, content: 　, id: KR6s0129_T_001-bkkind14}
+  - {type: variant, offset: 167, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 168, content: '', id: itemT55p1140c0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0401}}
+  - {type: line-break, offset: 168, content: '', id: KR6s0129_T_001-1140c05, ed: T, 'n': 1140c05}
+  - {type: xml-element, offset: 168, content: '', id: itemT55p1140c0501, name: item, role: open, attrs: {'xml:id': itemT55p1140c0501}}
+  - {type: variant, offset: 168, length: 11, content: 同經要略三卷　奧州德一撰, 甲: 同經肝心一卷興福寺善珠撰}
+  - {type: indent, offset: 174, content: 　, id: KR6s0129_T_001-bkkind15}
+  - {type: variant, offset: 178, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 179, content: '', id: itemT55p1140c0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0501}}
+  - {type: line-break, offset: 179, content: '', id: KR6s0129_T_001-1140c06, ed: T, 'n': 1140c06}
+  - {type: xml-element, offset: 179, content: '', id: itemT55p1140c0601, name: item, role: open, attrs: {'xml:id': itemT55p1140c0601}}
+  - {type: variant, offset: 179, length: 12, content: 同經肝心一卷　興福寺善珠撰, 甲: 同經要略三卷奧州德一撰}
+  - {type: indent, offset: 185, content: 　, id: KR6s0129_T_001-bkkind16}
+  - {type: variant, offset: 190, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 191, content: '', id: itemT55p1140c0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0601}}
+  - {type: line-break, offset: 191, content: '', id: KR6s0129_T_001-1140c07, ed: T, 'n': 1140c07}
+  - {type: xml-element, offset: 191, content: '', id: itemT55p1140c0701, name: item, role: open, attrs: {'xml:id': itemT55p1140c0701}}
+  - {type: indent, offset: 197, content: 　, id: KR6s0129_T_001-bkkind17}
+  - {type: variant, offset: 199, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 200, content: '', id: itemT55p1140c0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0701}}
+  - {type: line-break, offset: 200, content: '', id: KR6s0129_T_001-1140c08, ed: T, 'n': 1140c08}
+  - {type: xml-element, offset: 200, content: '', id: itemT55p1140c0801, name: item, role: open, attrs: {'xml:id': itemT55p1140c0801}}
+  - {type: indent, offset: 206, content: 　, id: KR6s0129_T_001-bkkind18}
+  - {type: xml-element, offset: 210, content: '', id: itemT55p1140c0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0801}}
+  - {type: line-break, offset: 210, content: '', id: KR6s0129_T_001-1140c09, ed: T, 'n': 1140c09}
+  - {type: xml-element, offset: 210, content: '', id: itemT55p1140c0901, name: item, role: open, attrs: {'xml:id': itemT55p1140c0901}}
+  - {type: indent, offset: 216, content: 　, id: KR6s0129_T_001-bkkind19}
+  - {type: variant, offset: 217, length: 1, content: 淨, 甲: 沼}
+  - {type: xml-element, offset: 218, content: '', id: itemT55p1140c0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c0901}}
+  - {type: line-break, offset: 218, content: '', id: KR6s0129_T_001-1140c10, ed: T, 'n': 1140c10}
+  - {type: xml-element, offset: 218, content: '', id: itemT55p1140c1001, name: item, role: open, attrs: {'xml:id': itemT55p1140c1001}}
+  - {type: indent, offset: 224, content: 　, id: KR6s0129_T_001-bkkind20}
+  - {type: xml-element, offset: 226, content: '', id: itemT55p1140c1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1001}}
+  - {type: line-break, offset: 226, content: '', id: KR6s0129_T_001-1140c11, ed: T, 'n': 1140c11}
+  - {type: xml-element, offset: 226, content: '', id: itemT55p1140c1101, name: item, role: open, attrs: {'xml:id': itemT55p1140c1101}}
+  - {type: indent, offset: 231, content: 　, id: KR6s0129_T_001-bkkind21}
+  - {type: variant, offset: 233, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 234, content: '', id: itemT55p1140c1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1101}}
+  - {type: line-break, offset: 234, content: '', id: KR6s0129_T_001-1140c12, ed: T, 'n': 1140c12}
+  - {type: xml-element, offset: 234, content: '', id: itemT55p1140c1201, name: item, role: open, attrs: {'xml:id': itemT55p1140c1201}}
+  - {type: indent, offset: 240, content: 　, id: KR6s0129_T_001-bkkind22}
+  - {type: xml-element, offset: 245, content: '', id: itemT55p1140c1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1201}}
+  - {type: line-break, offset: 245, content: '', id: KR6s0129_T_001-1140c13, ed: T, 'n': 1140c13}
+  - {type: xml-element, offset: 245, content: '', id: itemT55p1140c1301, name: item, role: open, attrs: {'xml:id': itemT55p1140c1301}}
+  - {type: indent, offset: 253, content: 　, id: KR6s0129_T_001-bkkind23}
+  - {type: xml-element, offset: 255, content: '', id: itemT55p1140c1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1301}}
+  - {type: line-break, offset: 255, content: '', id: KR6s0129_T_001-1140c14, ed: T, 'n': 1140c14}
+  - {type: xml-element, offset: 255, content: '', id: itemT55p1140c1401, name: item, role: open, attrs: {'xml:id': itemT55p1140c1401}}
+  - {type: indent, offset: 261, content: 　, id: KR6s0129_T_001-bkkind24}
+  - {type: xml-element, offset: 263, content: '', id: itemT55p1140c1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1401}}
+  - {type: line-break, offset: 263, content: '', id: KR6s0129_T_001-1140c15, ed: T, 'n': 1140c15}
+  - {type: xml-element, offset: 263, content: '', id: itemT55p1140c1501, name: item, role: open, attrs: {'xml:id': itemT55p1140c1501}}
+  - {type: indent, offset: 272, content: 　, id: KR6s0129_T_001-bkkind25}
+  - {type: variant, offset: 277, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 278, content: '', id: itemT55p1140c1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1501}}
+  - {type: line-break, offset: 278, content: '', id: KR6s0129_T_001-1140c16, ed: T, 'n': 1140c16}
+  - {type: xml-element, offset: 278, content: '', id: itemT55p1140c1601, name: item, role: open, attrs: {'xml:id': itemT55p1140c1601}}
+  - {type: indent, offset: 286, content: 　, id: KR6s0129_T_001-bkkind26}
+  - {type: xml-element, offset: 289, content: '', id: itemT55p1140c1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1601}}
+  - {type: line-break, offset: 289, content: '', id: KR6s0129_T_001-1140c17, ed: T, 'n': 1140c17}
+  - {type: xml-element, offset: 289, content: '', id: itemT55p1140c1701, name: item, role: open, attrs: {'xml:id': itemT55p1140c1701}}
+  - {type: punctuation, offset: 293, content: □, id: KR6s0129_T_001-bkkpn1}
+  - {type: variant, offset: 293, length: 1, content: 卷, 甲: ''}
+  - {type: indent, offset: 294, content: 　, id: KR6s0129_T_001-bkkind27}
+  - {type: variant, offset: 296, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 297, content: '', id: itemT55p1140c1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1701}}
+  - {type: line-break, offset: 297, content: '', id: KR6s0129_T_001-1140c18, ed: T, 'n': 1140c18}
+  - {type: xml-element, offset: 297, content: '', id: itemT55p1140c1801, name: item, role: open, attrs: {'xml:id': itemT55p1140c1801}}
+  - {type: indent, offset: 304, content: 　, id: KR6s0129_T_001-bkkind28}
+  - {type: variant, offset: 309, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 310, content: '', id: itemT55p1140c1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1801}}
+  - {type: line-break, offset: 310, content: '', id: KR6s0129_T_001-1140c19, ed: T, 'n': 1140c19}
+  - {type: xml-element, offset: 310, content: '', id: itemT55p1140c1901, name: item, role: open, attrs: {'xml:id': itemT55p1140c1901}}
+  - {type: xml-element, offset: 316, content: '', id: itemT55p1140c1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c1901}}
+  - {type: line-break, offset: 316, content: '', id: KR6s0129_T_001-1140c20, ed: T, 'n': 1140c20}
+  - {type: xml-element, offset: 316, content: '', id: itemT55p1140c2001, name: item, role: open, attrs: {'xml:id': itemT55p1140c2001}}
+  - {type: indent, offset: 322, content: 　, id: KR6s0129_T_001-bkkind29}
+  - {type: xml-element, offset: 324, content: '', id: itemT55p1140c2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c2001}}
+  - {type: line-break, offset: 324, content: '', id: KR6s0129_T_001-1140c21, ed: T, 'n': 1140c21}
+  - {type: xml-element, offset: 324, content: '', id: itemT55p1140c2101, name: item, role: open, attrs: {'xml:id': itemT55p1140c2101}}
+  - {type: indent, offset: 330, content: 　, id: KR6s0129_T_001-bkkind30}
+  - {type: xml-element, offset: 335, content: '', id: itemT55p1140c2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c2101}}
+  - {type: line-break, offset: 335, content: '', id: KR6s0129_T_001-1140c22, ed: T, 'n': 1140c22}
+  - {type: xml-element, offset: 335, content: '', id: itemT55p1140c2201, name: item, role: open, attrs: {'xml:id': itemT55p1140c2201}}
+  - {type: indent, offset: 341, content: 　, id: KR6s0129_T_001-bkkind31}
+  - {type: xml-element, offset: 346, content: '', id: itemT55p1140c2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1140c2201}}
+  - {type: page-break, offset: 346, content: '', id: KR6s0129_T_001-1141a, 'n': 1141a, ed: T, source_xml_id: T55.2181.1141a}
+  - {type: line-break, offset: 346, content: '', id: KR6s0129_T_001-1141a01, ed: T, 'n': 1141a01}
+  - {type: xml-element, offset: 346, content: '', id: itemT55p1141a0101, name: item, role: open, attrs: {'xml:id': itemT55p1141a0101}}
+  - {type: indent, offset: 350, content: 　, id: KR6s0129_T_001-bkkind32}
+  - {type: xml-element, offset: 352, content: '', id: itemT55p1141a0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0101}}
+  - {type: line-break, offset: 352, content: '', id: KR6s0129_T_001-1141a02, ed: T, 'n': 1141a02}
+  - {type: xml-element, offset: 352, content: '', id: itemT55p1141a0201, name: item, role: open, attrs: {'xml:id': itemT55p1141a0201}}
+  - {type: indent, offset: 360, content: 　, id: KR6s0129_T_001-bkkind33}
+  - {type: xml-element, offset: 362, content: '', id: itemT55p1141a0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0201}}
+  - {type: line-break, offset: 362, content: '', id: KR6s0129_T_001-1141a03, ed: T, 'n': 1141a03}
+  - {type: xml-element, offset: 362, content: '', id: itemT55p1141a0301, name: item, role: open, attrs: {'xml:id': itemT55p1141a0301}}
+  - {type: indent, offset: 370, content: 　, id: KR6s0129_T_001-bkkind34}
+  - {type: variant, offset: 372, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 373, content: '', id: itemT55p1141a0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0301}}
+  - {type: line-break, offset: 373, content: '', id: KR6s0129_T_001-1141a04, ed: T, 'n': 1141a04}
+  - {type: xml-element, offset: 373, content: '', id: itemT55p1141a0401, name: item, role: open, attrs: {'xml:id': itemT55p1141a0401}}
+  - {type: indent, offset: 378, content: 　, id: KR6s0129_T_001-bkkind35}
+  - {type: xml-element, offset: 380, content: '', id: itemT55p1141a0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0401}}
+  - {type: line-break, offset: 380, content: '', id: KR6s0129_T_001-1141a05, ed: T, 'n': 1141a05}
+  - {type: xml-element, offset: 380, content: '', id: itemT55p1141a0501, name: item, role: open, attrs: {'xml:id': itemT55p1141a0501}}
+  - {type: indent, offset: 385, content: 　, id: KR6s0129_T_001-bkkind36}
+  - {type: xml-element, offset: 390, content: '', id: itemT55p1141a0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0501}}
+  - {type: line-break, offset: 390, content: '', id: KR6s0129_T_001-1141a06, ed: T, 'n': 1141a06}
+  - {type: xml-element, offset: 390, content: '', id: itemT55p1141a0601, name: item, role: open, attrs: {'xml:id': itemT55p1141a0601}}
+  - {type: xml-element, offset: 397, content: '', id: KR6s0129_T_001-bkkxmlele14, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 397, length: 4, content: 本末六卷, 甲: ''}
+  - {type: xml-element, offset: 401, content: '', id: KR6s0129_T_001-bkkxmlele15, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 401, content: 　, id: KR6s0129_T_001-bkkind37}
+  - {type: xml-element, offset: 403, content: '', id: itemT55p1141a0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0601}}
+  - {type: line-break, offset: 403, content: '', id: KR6s0129_T_001-1141a07, ed: T, 'n': 1141a07}
+  - {type: xml-element, offset: 403, content: '', id: itemT55p1141a0701, name: item, role: open, attrs: {'xml:id': itemT55p1141a0701}}
+  - {type: indent, offset: 411, content: 　, id: KR6s0129_T_001-bkkind38}
+  - {type: variant, offset: 411, length: 2, content: 大乘, 甲: ''}
+  - {type: xml-element, offset: 415, content: '', id: itemT55p1141a0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0701}}
+  - {type: line-break, offset: 415, content: '', id: KR6s0129_T_001-1141a08, ed: T, 'n': 1141a08}
+  - {type: xml-element, offset: 415, content: '', id: itemT55p1141a0801, name: item, role: open, attrs: {'xml:id': itemT55p1141a0801}}
+  - {type: indent, offset: 421, content: 　, id: KR6s0129_T_001-bkkind39}
+  - {type: xml-element, offset: 423, content: '', id: itemT55p1141a0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0801}}
+  - {type: line-break, offset: 423, content: '', id: KR6s0129_T_001-1141a09, ed: T, 'n': 1141a09}
+  - {type: xml-element, offset: 423, content: '', id: itemT55p1141a0901, name: item, role: open, attrs: {'xml:id': itemT55p1141a0901}}
+  - {type: indent, offset: 428, content: 　, id: KR6s0129_T_001-bkkind40}
+  - {type: xml-element, offset: 430, content: '', id: itemT55p1141a0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a0901}}
+  - {type: line-break, offset: 430, content: '', id: KR6s0129_T_001-1141a10, ed: T, 'n': 1141a10}
+  - {type: xml-element, offset: 430, content: '', id: itemT55p1141a1001, name: item, role: open, attrs: {'xml:id': itemT55p1141a1001}}
+  - {type: indent, offset: 439, content: 　, id: KR6s0129_T_001-bkkind41}
+  - {type: xml-element, offset: 441, content: '', id: itemT55p1141a1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1001}}
+  - {type: line-break, offset: 441, content: '', id: KR6s0129_T_001-1141a11, ed: T, 'n': 1141a11}
+  - {type: xml-element, offset: 441, content: '', id: itemT55p1141a1101, name: item, role: open, attrs: {'xml:id': itemT55p1141a1101}}
+  - {type: indent, offset: 447, content: 　, id: KR6s0129_T_001-bkkind42}
+  - {type: xml-element, offset: 449, content: '', id: itemT55p1141a1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1101}}
+  - {type: line-break, offset: 449, content: '', id: KR6s0129_T_001-1141a12, ed: T, 'n': 1141a12}
+  - {type: xml-element, offset: 449, content: '', id: itemT55p1141a1201, name: item, role: open, attrs: {'xml:id': itemT55p1141a1201}}
+  - {type: indent, offset: 458, content: 　, id: KR6s0129_T_001-bkkind43}
+  - {type: variant, offset: 459, length: 1, content: 寂, 甲: 寂私云印本基師述恐後人書矣}
+  - {type: xml-element, offset: 460, content: '', id: itemT55p1141a1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1201}}
+  - {type: line-break, offset: 460, content: '', id: KR6s0129_T_001-1141a13, ed: T, 'n': 1141a13}
+  - {type: xml-element, offset: 460, content: '', id: itemT55p1141a1301, name: item, role: open, attrs: {'xml:id': itemT55p1141a1301}}
+  - {type: indent, offset: 466, content: 　, id: KR6s0129_T_001-bkkind44}
+  - {type: variant, offset: 466, length: 2, content: 大乘, 甲: ''}
+  - {type: xml-element, offset: 470, content: '', id: itemT55p1141a1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1301}}
+  - {type: line-break, offset: 470, content: '', id: KR6s0129_T_001-1141a14, ed: T, 'n': 1141a14}
+  - {type: xml-element, offset: 470, content: '', id: itemT55p1141a1401, name: item, role: open, attrs: {'xml:id': itemT55p1141a1401}}
+  - {type: indent, offset: 475, content: 　, id: KR6s0129_T_001-bkkind45}
+  - {type: variant, offset: 476, length: 2, content: 經撰, 甲: 倫}
+  - {type: xml-element, offset: 478, content: '', id: itemT55p1141a1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1401}}
+  - {type: line-break, offset: 478, content: '', id: KR6s0129_T_001-1141a15, ed: T, 'n': 1141a15}
+  - {type: xml-element, offset: 478, content: '', id: itemT55p1141a1501, name: item, role: open, attrs: {'xml:id': itemT55p1141a1501}}
+  - {type: indent, offset: 484, content: 　, id: KR6s0129_T_001-bkkind46}
+  - {type: xml-element, offset: 486, content: '', id: itemT55p1141a1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1501}}
+  - {type: line-break, offset: 486, content: '', id: KR6s0129_T_001-1141a16, ed: T, 'n': 1141a16}
+  - {type: xml-element, offset: 486, content: '', id: itemT55p1141a1601, name: item, role: open, attrs: {'xml:id': itemT55p1141a1601}}
+  - {type: variant, offset: 488, length: 1, content: 注, 甲: 法}
+  - {type: indent, offset: 491, content: 　, id: KR6s0129_T_001-bkkind47}
+  - {type: variant, offset: 491, length: 1, content: 清, 甲: 聖}
+  - {type: xml-element, offset: 493, content: '', id: itemT55p1141a1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1601}}
+  - {type: line-break, offset: 493, content: '', id: KR6s0129_T_001-1141a17, ed: T, 'n': 1141a17}
+  - {type: xml-element, offset: 493, content: '', id: itemT55p1141a1701, name: item, role: open, attrs: {'xml:id': itemT55p1141a1701}}
+  - {type: variant, offset: 496, length: 1, content: 蹟, 甲: 𭋂}
+  - {type: indent, offset: 499, content: 　, id: KR6s0129_T_001-bkkind48}
+  - {type: xml-element, offset: 501, content: '', id: itemT55p1141a1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1701}}
+  - {type: line-break, offset: 501, content: '', id: KR6s0129_T_001-1141a18, ed: T, 'n': 1141a18}
+  - {type: xml-element, offset: 501, content: '', id: itemT55p1141a1801, name: item, role: open, attrs: {'xml:id': itemT55p1141a1801}}
+  - {type: indent, offset: 510, content: 　, id: KR6s0129_T_001-bkkind49}
+  - {type: variant, offset: 510, length: 2, content: 大乘, 甲: ''}
+  - {type: xml-element, offset: 514, content: '', id: itemT55p1141a1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1801}}
+  - {type: line-break, offset: 514, content: '', id: KR6s0129_T_001-1141a19, ed: T, 'n': 1141a19}
+  - {type: xml-element, offset: 514, content: '', id: itemT55p1141a1901, name: item, role: open, attrs: {'xml:id': itemT55p1141a1901}}
+  - {type: variant, offset: 518, length: 2, content: 三卷, 甲: 長五經二論會釋}
+  - {type: xml-element, offset: 520, content: '', id: KR6s0129_T_001-bkkxmlele16, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 520, length: 7, content: 長五經二論會釋, 甲: 三卷}
+  - {type: xml-element, offset: 527, content: '', id: KR6s0129_T_001-bkkxmlele17, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 527, content: 　, id: KR6s0129_T_001-bkkind50}
+  - {type: xml-element, offset: 529, content: '', id: itemT55p1141a1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a1901}}
+  - {type: line-break, offset: 529, content: '', id: KR6s0129_T_001-1141a20, ed: T, 'n': 1141a20}
+  - {type: xml-element, offset: 529, content: '', id: itemT55p1141a2001, name: item, role: open, attrs: {'xml:id': itemT55p1141a2001}}
+  - {type: indent, offset: 534, content: 　, id: KR6s0129_T_001-bkkind51}
+  - {type: variant, offset: 534, length: 1, content: 漢, 甲: 普}
+  - {type: xml-element, offset: 536, content: '', id: itemT55p1141a2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2001}}
+  - {type: line-break, offset: 536, content: '', id: KR6s0129_T_001-1141a21, ed: T, 'n': 1141a21}
+  - {type: xml-element, offset: 536, content: '', id: itemT55p1141a2101, name: item, role: open, attrs: {'xml:id': itemT55p1141a2101}}
+  - {type: indent, offset: 541, content: 　, id: KR6s0129_T_001-bkkind52}
+  - {type: xml-element, offset: 543, content: '', id: itemT55p1141a2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2101}}
+  - {type: line-break, offset: 543, content: '', id: KR6s0129_T_001-1141a22, ed: T, 'n': 1141a22}
+  - {type: xml-element, offset: 543, content: '', id: itemT55p1141a2201, name: item, role: open, attrs: {'xml:id': itemT55p1141a2201}}
+  - {type: punctuation, offset: 546, content: □, id: KR6s0129_T_001-bkkpn2}
+  - {type: variant, offset: 546, length: 0, content: □, 甲: 二}
+  - {type: indent, offset: 547, content: 　, id: KR6s0129_T_001-bkkind53}
+  - {type: xml-element, offset: 549, content: '', id: itemT55p1141a2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2201}}
+  - {type: line-break, offset: 549, content: '', id: KR6s0129_T_001-1141a23, ed: T, 'n': 1141a23}
+  - {type: xml-element, offset: 549, content: '', id: itemT55p1141a2301, name: item, role: open, attrs: {'xml:id': itemT55p1141a2301}}
+  - {type: indent, offset: 555, content: 　, id: KR6s0129_T_001-bkkind54}
+  - {type: variant, offset: 556, length: 2, content: 氤集, 甲: 氳}
+  - {type: xml-element, offset: 558, content: '', id: itemT55p1141a2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2301}}
+  - {type: line-break, offset: 558, content: '', id: KR6s0129_T_001-1141a24, ed: T, 'n': 1141a24}
+  - {type: xml-element, offset: 558, content: '', id: itemT55p1141a2401, name: item, role: open, attrs: {'xml:id': itemT55p1141a2401}}
+  - {type: indent, offset: 564, content: 　, id: KR6s0129_T_001-bkkind55}
+  - {type: variant, offset: 564, length: 1, content: 璟, 甲: 憬}
+  - {type: variant, offset: 566, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 567, content: '', id: itemT55p1141a2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2401}}
+  - {type: line-break, offset: 567, content: '', id: KR6s0129_T_001-1141a25, ed: T, 'n': 1141a25}
+  - {type: xml-element, offset: 567, content: '', id: itemT55p1141a2501, name: item, role: open, attrs: {'xml:id': itemT55p1141a2501}}
+  - {type: indent, offset: 574, content: 　, id: KR6s0129_T_001-bkkind56}
+  - {type: xml-element, offset: 579, content: '', id: itemT55p1141a2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2501}}
+  - {type: line-break, offset: 579, content: '', id: KR6s0129_T_001-1141a26, ed: T, 'n': 1141a26}
+  - {type: xml-element, offset: 579, content: '', id: itemT55p1141a2601, name: item, role: open, attrs: {'xml:id': itemT55p1141a2601}}
+  - {type: indent, offset: 584, content: 　, id: KR6s0129_T_001-bkkind57}
+  - {type: variant, offset: 586, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 587, content: '', id: itemT55p1141a2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2601}}
+  - {type: line-break, offset: 587, content: '', id: KR6s0129_T_001-1141a27, ed: T, 'n': 1141a27}
+  - {type: xml-element, offset: 587, content: '', id: itemT55p1141a2701, name: item, role: open, attrs: {'xml:id': itemT55p1141a2701}}
+  - {type: indent, offset: 593, content: 　, id: KR6s0129_T_001-bkkind58}
+  - {type: xml-element, offset: 595, content: '', id: itemT55p1141a2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2701}}
+  - {type: line-break, offset: 595, content: '', id: KR6s0129_T_001-1141a28, ed: T, 'n': 1141a28}
+  - {type: xml-element, offset: 595, content: '', id: itemT55p1141a2801, name: item, role: open, attrs: {'xml:id': itemT55p1141a2801}}
+  - {type: indent, offset: 600, content: 　, id: KR6s0129_T_001-bkkind59}
+  - {type: variant, offset: 602, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 603, content: '', id: itemT55p1141a2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2801}}
+  - {type: line-break, offset: 603, content: '', id: KR6s0129_T_001-1141a29, ed: T, 'n': 1141a29}
+  - {type: xml-element, offset: 603, content: '', id: itemT55p1141a2901, name: item, role: open, attrs: {'xml:id': itemT55p1141a2901}}
+  - {type: indent, offset: 608, content: 　, id: KR6s0129_T_001-bkkind60}
+  - {type: variant, offset: 610, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 611, content: '', id: itemT55p1141a2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141a2901}}
+  - {type: page-break, offset: 611, content: '', id: KR6s0129_T_001-1141b, 'n': 1141b, ed: T, source_xml_id: T55.2181.1141b}
+  - {type: line-break, offset: 611, content: '', id: KR6s0129_T_001-1141b01, ed: T, 'n': 1141b01}
+  - {type: xml-element, offset: 611, content: '', id: itemT55p1141b0101, name: item, role: open, attrs: {'xml:id': itemT55p1141b0101}}
+  - {type: indent, offset: 616, content: 　, id: KR6s0129_T_001-bkkind61}
+  - {type: variant, offset: 618, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 619, content: '', id: itemT55p1141b0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0101}}
+  - {type: line-break, offset: 619, content: '', id: KR6s0129_T_001-1141b02, ed: T, 'n': 1141b02}
+  - {type: xml-element, offset: 619, content: '', id: itemT55p1141b0201, name: item, role: open, attrs: {'xml:id': itemT55p1141b0201}}
+  - {type: indent, offset: 625, content: 　, id: KR6s0129_T_001-bkkind62}
+  - {type: xml-element, offset: 627, content: '', id: itemT55p1141b0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0201}}
+  - {type: line-break, offset: 627, content: '', id: KR6s0129_T_001-1141b03, ed: T, 'n': 1141b03}
+  - {type: xml-element, offset: 627, content: '', id: itemT55p1141b0301, name: item, role: open, attrs: {'xml:id': itemT55p1141b0301}}
+  - {type: indent, offset: 636, content: 　, id: KR6s0129_T_001-bkkind63}
+  - {type: xml-element, offset: 638, content: '', id: itemT55p1141b0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0301}}
+  - {type: line-break, offset: 638, content: '', id: KR6s0129_T_001-1141b04, ed: T, 'n': 1141b04}
+  - {type: xml-element, offset: 638, content: '', id: itemT55p1141b0401, name: item, role: open, attrs: {'xml:id': itemT55p1141b0401}}
+  - {type: indent, offset: 645, content: 　, id: KR6s0129_T_001-bkkind64}
+  - {type: xml-element, offset: 647, content: '', id: itemT55p1141b0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0401}}
+  - {type: line-break, offset: 647, content: '', id: KR6s0129_T_001-1141b05, ed: T, 'n': 1141b05}
+  - {type: xml-element, offset: 647, content: '', id: itemT55p1141b0501, name: item, role: open, attrs: {'xml:id': itemT55p1141b0501}}
+  - {type: indent, offset: 652, content: 　, id: KR6s0129_T_001-bkkind65}
+  - {type: xml-element, offset: 654, content: '', id: itemT55p1141b0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0501}}
+  - {type: line-break, offset: 654, content: '', id: KR6s0129_T_001-1141b06, ed: T, 'n': 1141b06}
+  - {type: xml-element, offset: 654, content: '', id: itemT55p1141b0601, name: item, role: open, attrs: {'xml:id': itemT55p1141b0601}}
+  - {type: indent, offset: 659, content: 　, id: KR6s0129_T_001-bkkind66}
+  - {type: xml-element, offset: 661, content: '', id: itemT55p1141b0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0601}}
+  - {type: line-break, offset: 661, content: '', id: KR6s0129_T_001-1141b07, ed: T, 'n': 1141b07}
+  - {type: xml-element, offset: 661, content: '', id: itemT55p1141b0701, name: item, role: open, attrs: {'xml:id': itemT55p1141b0701}}
+  - {type: variant, offset: 666, length: 1, content: 疏, 甲: ''}
+  - {type: indent, offset: 669, content: 　, id: KR6s0129_T_001-bkkind67}
+  - {type: xml-element, offset: 671, content: '', id: itemT55p1141b0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0701}}
+  - {type: line-break, offset: 671, content: '', id: KR6s0129_T_001-1141b08, ed: T, 'n': 1141b08}
+  - {type: xml-element, offset: 671, content: '', id: itemT55p1141b0801, name: item, role: open, attrs: {'xml:id': itemT55p1141b0801}}
+  - {type: indent, offset: 678, content: 　, id: KR6s0129_T_001-bkkind68}
+  - {type: xml-element, offset: 680, content: '', id: itemT55p1141b0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0801}}
+  - {type: line-break, offset: 680, content: '', id: KR6s0129_T_001-1141b09, ed: T, 'n': 1141b09}
+  - {type: xml-element, offset: 680, content: '', id: itemT55p1141b0901, name: item, role: open, attrs: {'xml:id': itemT55p1141b0901}}
+  - {type: indent, offset: 686, content: 　, id: KR6s0129_T_001-bkkind69}
+  - {type: xml-element, offset: 692, content: '', id: itemT55p1141b0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b0901}}
+  - {type: line-break, offset: 692, content: '', id: KR6s0129_T_001-1141b10, ed: T, 'n': 1141b10}
+  - {type: xml-element, offset: 692, content: '', id: itemT55p1141b1001, name: item, role: open, attrs: {'xml:id': itemT55p1141b1001}}
+  - {type: variant, offset: 696, length: 2, content: 三卷, 甲: ''}
+  - {type: indent, offset: 698, content: 　, id: KR6s0129_T_001-bkkind70}
+  - {type: variant, offset: 700, length: 2, content: 昉撰, 甲: 神昉}
+  - {type: xml-element, offset: 702, content: '', id: itemT55p1141b1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1001}}
+  - {type: line-break, offset: 702, content: '', id: KR6s0129_T_001-1141b11, ed: T, 'n': 1141b11}
+  - {type: xml-element, offset: 702, content: '', id: itemT55p1141b1101, name: item, role: open, attrs: {'xml:id': itemT55p1141b1101}}
+  - {type: variant, offset: 707, length: 2, content: 十卷, 甲: ''}
+  - {type: indent, offset: 709, content: 　, id: KR6s0129_T_001-bkkind71}
+  - {type: variant, offset: 711, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 712, content: '', id: itemT55p1141b1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1101}}
+  - {type: line-break, offset: 712, content: '', id: KR6s0129_T_001-1141b12, ed: T, 'n': 1141b12}
+  - {type: xml-element, offset: 712, content: '', id: itemT55p1141b1201, name: item, role: open, attrs: {'xml:id': itemT55p1141b1201}}
+  - {type: indent, offset: 721, content: 　, id: KR6s0129_T_001-bkkind72}
+  - {type: variant, offset: 723, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 724, content: '', id: itemT55p1141b1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1201}}
+  - {type: line-break, offset: 724, content: '', id: KR6s0129_T_001-1141b13, ed: T, 'n': 1141b13}
+  - {type: xml-element, offset: 724, content: '', id: itemT55p1141b1301, name: item, role: open, attrs: {'xml:id': itemT55p1141b1301}}
+  - {type: indent, offset: 731, content: 　, id: KR6s0129_T_001-bkkind73}
+  - {type: variant, offset: 731, length: 1, content: 璟, 甲: 憬}
+  - {type: variant, offset: 733, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 734, content: '', id: itemT55p1141b1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1301}}
+  - {type: line-break, offset: 734, content: '', id: KR6s0129_T_001-1141b14, ed: T, 'n': 1141b14}
+  - {type: xml-element, offset: 734, content: '', id: itemT55p1141b1401, name: item, role: open, attrs: {'xml:id': itemT55p1141b1401}}
+  - {type: indent, offset: 741, content: 　, id: KR6s0129_T_001-bkkind74}
+  - {type: variant, offset: 741, length: 2, content: 大乘, 甲: ''}
+  - {type: variant, offset: 744, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 745, content: '', id: itemT55p1141b1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1401}}
+  - {type: line-break, offset: 745, content: '', id: KR6s0129_T_001-1141b15, ed: T, 'n': 1141b15}
+  - {type: xml-element, offset: 745, content: '', id: itemT55p1141b1501, name: item, role: open, attrs: {'xml:id': itemT55p1141b1501}}
+  - {type: indent, offset: 752, content: 　, id: KR6s0129_T_001-bkkind75}
+  - {type: xml-element, offset: 754, content: '', id: itemT55p1141b1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1501}}
+  - {type: line-break, offset: 754, content: '', id: KR6s0129_T_001-1141b16, ed: T, 'n': 1141b16}
+  - {type: xml-element, offset: 754, content: '', id: itemT55p1141b1601, name: item, role: open, attrs: {'xml:id': itemT55p1141b1601}}
+  - {type: variant, offset: 758, length: 1, content: 佛, 甲: ''}
+  - {type: indent, offset: 765, content: 　, id: KR6s0129_T_001-bkkind76}
+  - {type: variant, offset: 767, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 768, content: '', id: itemT55p1141b1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1601}}
+  - {type: line-break, offset: 768, content: '', id: KR6s0129_T_001-1141b17, ed: T, 'n': 1141b17}
+  - {type: xml-element, offset: 768, content: '', id: itemT55p1141b1701, name: item, role: open, attrs: {'xml:id': itemT55p1141b1701}}
+  - {type: indent, offset: 775, content: 　, id: KR6s0129_T_001-bkkind77}
+  - {type: variant, offset: 775, length: 2, content: 大乘, 甲: ''}
+  - {type: variant, offset: 778, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 779, content: '', id: itemT55p1141b1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1701}}
+  - {type: line-break, offset: 779, content: '', id: KR6s0129_T_001-1141b18, ed: T, 'n': 1141b18}
+  - {type: xml-element, offset: 779, content: '', id: itemT55p1141b1801, name: item, role: open, attrs: {'xml:id': itemT55p1141b1801}}
+  - {type: indent, offset: 784, content: 　, id: KR6s0129_T_001-bkkind78}
+  - {type: variant, offset: 786, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 787, content: '', id: itemT55p1141b1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1801}}
+  - {type: line-break, offset: 787, content: '', id: KR6s0129_T_001-1141b19, ed: T, 'n': 1141b19}
+  - {type: xml-element, offset: 787, content: '', id: itemT55p1141b1901, name: item, role: open, attrs: {'xml:id': itemT55p1141b1901}}
+  - {type: indent, offset: 792, content: 　, id: KR6s0129_T_001-bkkind79}
+  - {type: variant, offset: 794, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 795, content: '', id: itemT55p1141b1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b1901}}
+  - {type: line-break, offset: 795, content: '', id: KR6s0129_T_001-1141b20, ed: T, 'n': 1141b20}
+  - {type: xml-element, offset: 795, content: '', id: itemT55p1141b2001, name: item, role: open, attrs: {'xml:id': itemT55p1141b2001}}
+  - {type: variant, offset: 802, length: 1, content: 卷, 甲: 卷基}
+  - {type: xml-element, offset: 803, content: '', id: itemT55p1141b2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2001}}
+  - {type: line-break, offset: 803, content: '', id: KR6s0129_T_001-1141b21, ed: T, 'n': 1141b21}
+  - {type: xml-element, offset: 803, content: '', id: itemT55p1141b2101, name: item, role: open, attrs: {'xml:id': itemT55p1141b2101}}
+  - {type: indent, offset: 810, content: 　, id: KR6s0129_T_001-bkkind80}
+  - {type: variant, offset: 810, length: 2, content: 大乘, 甲: ''}
+  - {type: variant, offset: 812, length: 1, content: 基, 甲: 基印本讚疏云}
+  - {type: variant, offset: 813, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 814, content: '', id: itemT55p1141b2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2101}}
+  - {type: line-break, offset: 814, content: '', id: KR6s0129_T_001-1141b22, ed: T, 'n': 1141b22}
+  - {type: xml-element, offset: 814, content: '', id: itemT55p1141b2201, name: item, role: open, attrs: {'xml:id': itemT55p1141b2201}}
+  - {type: indent, offset: 822, content: 　, id: KR6s0129_T_001-bkkind81}
+  - {type: variant, offset: 822, length: 2, content: 同上, 甲: 基}
+  - {type: xml-element, offset: 824, content: '', id: itemT55p1141b2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2201}}
+  - {type: line-break, offset: 824, content: '', id: KR6s0129_T_001-1141b23, ed: T, 'n': 1141b23}
+  - {type: xml-element, offset: 824, content: '', id: itemT55p1141b2301, name: item, role: open, attrs: {'xml:id': itemT55p1141b2301}}
+  - {type: variant, offset: 827, length: 1, content: 生, 甲: 生經成佛經疏一卷}
+  - {type: indent, offset: 828, content: 　, id: KR6s0129_T_001-bkkind82}
+  - {type: variant, offset: 828, length: 2, content: 同上, 甲: 基}
+  - {type: xml-element, offset: 830, content: '', id: itemT55p1141b2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2301}}
+  - {type: line-break, offset: 830, content: '', id: KR6s0129_T_001-1141b24, ed: T, 'n': 1141b24}
+  - {type: xml-element, offset: 830, content: '', id: itemT55p1141b2401, name: item, role: open, attrs: {'xml:id': itemT55p1141b2401}}
+  - {type: variant, offset: 830, length: 1, content: 三, 甲: ''}
+  - {type: indent, offset: 837, content: 　, id: KR6s0129_T_001-bkkind83}
+  - {type: variant, offset: 837, length: 1, content: 璟, 甲: 憬}
+  - {type: variant, offset: 839, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 840, content: '', id: itemT55p1141b2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2401}}
+  - {type: line-break, offset: 840, content: '', id: KR6s0129_T_001-1141b25, ed: T, 'n': 1141b25}
+  - {type: xml-element, offset: 840, content: '', id: itemT55p1141b2501, name: item, role: open, attrs: {'xml:id': itemT55p1141b2501}}
+  - {type: indent, offset: 846, content: 　, id: KR6s0129_T_001-bkkind84}
+  - {type: variant, offset: 848, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 849, content: '', id: itemT55p1141b2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2501}}
+  - {type: line-break, offset: 849, content: '', id: KR6s0129_T_001-1141b26, ed: T, 'n': 1141b26}
+  - {type: xml-element, offset: 849, content: '', id: itemT55p1141b2601, name: item, role: open, attrs: {'xml:id': itemT55p1141b2601}}
+  - {type: indent, offset: 854, content: 　, id: KR6s0129_T_001-bkkind85}
+  - {type: variant, offset: 854, length: 2, content: 善珠, 甲: 同上}
+  - {type: xml-element, offset: 856, content: '', id: itemT55p1141b2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2601}}
+  - {type: line-break, offset: 856, content: '', id: KR6s0129_T_001-1141b27, ed: T, 'n': 1141b27}
+  - {type: xml-element, offset: 856, content: '', id: itemT55p1141b2701, name: item, role: open, attrs: {'xml:id': itemT55p1141b2701}}
+  - {type: indent, offset: 863, content: 　, id: KR6s0129_T_001-bkkind86}
+  - {type: variant, offset: 864, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 865, content: '', id: itemT55p1141b2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2701}}
+  - {type: line-break, offset: 865, content: '', id: KR6s0129_T_001-1141b28, ed: T, 'n': 1141b28}
+  - {type: xml-element, offset: 865, content: '', id: itemT55p1141b2801, name: item, role: open, attrs: {'xml:id': itemT55p1141b2801}}
+  - {type: variant, offset: 865, length: 9, content: 解深密經疏十卷　圓測, 甲: ''}
+  - {type: indent, offset: 872, content: 　, id: KR6s0129_T_001-bkkind87}
+  - {type: xml-element, offset: 874, content: '', id: itemT55p1141b2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2801}}
+  - {type: line-break, offset: 874, content: '', id: KR6s0129_T_001-1141b29, ed: T, 'n': 1141b29}
+  - {type: xml-element, offset: 874, content: '', id: itemT55p1141b2901, name: item, role: open, attrs: {'xml:id': itemT55p1141b2901}}
+  - {type: variant, offset: 874, length: 1, content: 同, 甲: 解深密}
+  - {type: indent, offset: 879, content: 　, id: KR6s0129_T_001-bkkind88}
+  - {type: xml-element, offset: 881, content: '', id: itemT55p1141b2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141b2901}}
+  - {type: page-break, offset: 881, content: '', id: KR6s0129_T_001-1141c, 'n': 1141c, ed: T, source_xml_id: T55.2181.1141c}
+  - {type: line-break, offset: 881, content: '', id: KR6s0129_T_001-1141c01, ed: T, 'n': 1141c01}
+  - {type: xml-element, offset: 881, content: '', id: itemT55p1141c0101, name: item, role: open, attrs: {'xml:id': itemT55p1141c0101}}
+  - {type: indent, offset: 889, content: 　, id: KR6s0129_T_001-bkkind89}
+  - {type: xml-element, offset: 894, content: '', id: itemT55p1141c0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0101}}
+  - {type: line-break, offset: 894, content: '', id: KR6s0129_T_001-1141c02, ed: T, 'n': 1141c02}
+  - {type: xml-element, offset: 894, content: '', id: itemT55p1141c0201, name: item, role: open, attrs: {'xml:id': itemT55p1141c0201}}
+  - {type: indent, offset: 900, content: 　, id: KR6s0129_T_001-bkkind90}
+  - {type: xml-element, offset: 904, content: '', id: itemT55p1141c0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0201}}
+  - {type: line-break, offset: 904, content: '', id: KR6s0129_T_001-1141c03, ed: T, 'n': 1141c03}
+  - {type: xml-element, offset: 904, content: '', id: itemT55p1141c0301, name: item, role: open, attrs: {'xml:id': itemT55p1141c0301}}
+  - {type: indent, offset: 910, content: 　, id: KR6s0129_T_001-bkkind91}
+  - {type: xml-element, offset: 912, content: '', id: itemT55p1141c0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0301}}
+  - {type: line-break, offset: 912, content: '', id: KR6s0129_T_001-1141c04, ed: T, 'n': 1141c04}
+  - {type: xml-element, offset: 912, content: '', id: itemT55p1141c0401, name: item, role: open, attrs: {'xml:id': itemT55p1141c0401}}
+  - {type: variant, offset: 914, length: 1, content: 王, 甲: 王經}
+  - {type: indent, offset: 918, content: 　, id: KR6s0129_T_001-bkkind92}
+  - {type: xml-element, offset: 920, content: '', id: itemT55p1141c0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0401}}
+  - {type: line-break, offset: 920, content: '', id: KR6s0129_T_001-1141c05, ed: T, 'n': 1141c05}
+  - {type: xml-element, offset: 920, content: '', id: itemT55p1141c0501, name: item, role: open, attrs: {'xml:id': itemT55p1141c0501}}
+  - {type: indent, offset: 926, content: 　, id: KR6s0129_T_001-bkkind93}
+  - {type: xml-element, offset: 928, content: '', id: itemT55p1141c0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0501}}
+  - {type: line-break, offset: 928, content: '', id: KR6s0129_T_001-1141c06, ed: T, 'n': 1141c06}
+  - {type: xml-element, offset: 928, content: '', id: itemT55p1141c0601, name: item, role: open, attrs: {'xml:id': itemT55p1141c0601}}
+  - {type: indent, offset: 934, content: 　, id: KR6s0129_T_001-bkkind94}
+  - {type: xml-element, offset: 936, content: '', id: itemT55p1141c0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0601}}
+  - {type: line-break, offset: 936, content: '', id: KR6s0129_T_001-1141c07, ed: T, 'n': 1141c07}
+  - {type: xml-element, offset: 936, content: '', id: itemT55p1141c0701, name: item, role: open, attrs: {'xml:id': itemT55p1141c0701}}
+  - {type: indent, offset: 943, content: 　, id: KR6s0129_T_001-bkkind95}
+  - {type: xml-element, offset: 945, content: '', id: itemT55p1141c0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0701}}
+  - {type: line-break, offset: 945, content: '', id: KR6s0129_T_001-1141c08, ed: T, 'n': 1141c08}
+  - {type: xml-element, offset: 945, content: '', id: itemT55p1141c0801, name: item, role: open, attrs: {'xml:id': itemT55p1141c0801}}
+  - {type: indent, offset: 953, content: 　, id: KR6s0129_T_001-bkkind96}
+  - {type: xml-element, offset: 955, content: '', id: itemT55p1141c0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0801}}
+  - {type: line-break, offset: 955, content: '', id: KR6s0129_T_001-1141c09, ed: T, 'n': 1141c09}
+  - {type: xml-element, offset: 955, content: '', id: itemT55p1141c0901, name: item, role: open, attrs: {'xml:id': itemT55p1141c0901}}
+  - {type: indent, offset: 962, content: 　, id: KR6s0129_T_001-bkkind97}
+  - {type: xml-element, offset: 964, content: '', id: itemT55p1141c0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c0901}}
+  - {type: line-break, offset: 964, content: '', id: KR6s0129_T_001-1141c10, ed: T, 'n': 1141c10}
+  - {type: xml-element, offset: 964, content: '', id: itemT55p1141c1001, name: item, role: open, attrs: {'xml:id': itemT55p1141c1001}}
+  - {type: indent, offset: 970, content: 　, id: KR6s0129_T_001-bkkind98}
+  - {type: variant, offset: 970, length: 1, content: 樸, 甲: 撲}
+  - {type: substitution, offset: 970, original: 樸, replacement: 朴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3880}}
+  - {type: variant, offset: 972, length: 1, content: 寺, 甲: ''}
+  - {type: xml-element, offset: 975, content: '', id: itemT55p1141c1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1001}}
+  - {type: line-break, offset: 975, content: '', id: KR6s0129_T_001-1141c11, ed: T, 'n': 1141c11}
+  - {type: xml-element, offset: 975, content: '', id: itemT55p1141c1101, name: item, role: open, attrs: {'xml:id': itemT55p1141c1101}}
+  - {type: indent, offset: 980, content: 　, id: KR6s0129_T_001-bkkind99}
+  - {type: xml-element, offset: 982, content: '', id: itemT55p1141c1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1101}}
+  - {type: line-break, offset: 982, content: '', id: KR6s0129_T_001-1141c12, ed: T, 'n': 1141c12}
+  - {type: xml-element, offset: 982, content: '', id: itemT55p1141c1201, name: item, role: open, attrs: {'xml:id': itemT55p1141c1201}}
+  - {type: variant, offset: 985, length: 1, content: 迹, 甲: 迹記}
+  - {type: indent, offset: 988, content: 　, id: KR6s0129_T_001-bkkind100}
+  - {type: xml-element, offset: 990, content: '', id: itemT55p1141c1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1201}}
+  - {type: line-break, offset: 990, content: '', id: KR6s0129_T_001-1141c13, ed: T, 'n': 1141c13}
+  - {type: xml-element, offset: 990, content: '', id: itemT55p1141c1301, name: item, role: open, attrs: {'xml:id': itemT55p1141c1301}}
+  - {type: variant, offset: 993, length: 1, content: 抄, 甲: 鈔}
+  - {type: indent, offset: 996, content: 　, id: KR6s0129_T_001-bkkind101}
+  - {type: xml-element, offset: 998, content: '', id: itemT55p1141c1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1301}}
+  - {type: line-break, offset: 998, content: '', id: KR6s0129_T_001-1141c14, ed: T, 'n': 1141c14}
+  - {type: xml-element, offset: 998, content: '', id: itemT55p1141c1401, name: item, role: open, attrs: {'xml:id': itemT55p1141c1401}}
+  - {type: indent, offset: 1004, content: 　, id: KR6s0129_T_001-bkkind102}
+  - {type: xml-element, offset: 1006, content: '', id: itemT55p1141c1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1401}}
+  - {type: line-break, offset: 1006, content: '', id: KR6s0129_T_001-1141c15, ed: T, 'n': 1141c15}
+  - {type: xml-element, offset: 1006, content: '', id: itemT55p1141c1501, name: item, role: open, attrs: {'xml:id': itemT55p1141c1501}}
+  - {type: indent, offset: 1014, content: 　, id: KR6s0129_T_001-bkkind103}
+  - {type: variant, offset: 1015, length: 3, content: 寂釋義, 甲: ''}
+  - {type: variant, offset: 1018, length: 1, content: 一, 甲: 寂}
+  - {type: xml-element, offset: 1020, content: '', id: itemT55p1141c1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1501}}
+  - {type: line-break, offset: 1020, content: '', id: KR6s0129_T_001-1141c16, ed: T, 'n': 1141c16}
+  - {type: xml-element, offset: 1020, content: '', id: itemT55p1141c1601, name: item, role: open, attrs: {'xml:id': itemT55p1141c1601}}
+  - {type: indent, offset: 1025, content: 　, id: KR6s0129_T_001-bkkind104}
+  - {type: variant, offset: 1027, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1028, content: '', id: itemT55p1141c1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1601}}
+  - {type: line-break, offset: 1028, content: '', id: KR6s0129_T_001-1141c17, ed: T, 'n': 1141c17}
+  - {type: xml-element, offset: 1028, content: '', id: itemT55p1141c1701, name: item, role: open, attrs: {'xml:id': itemT55p1141c1701}}
+  - {type: indent, offset: 1034, content: 　, id: KR6s0129_T_001-bkkind105}
+  - {type: xml-element, offset: 1037, content: '', id: itemT55p1141c1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1701}}
+  - {type: line-break, offset: 1037, content: '', id: KR6s0129_T_001-1141c18, ed: T, 'n': 1141c18}
+  - {type: xml-element, offset: 1037, content: '', id: itemT55p1141c1801, name: item, role: open, attrs: {'xml:id': itemT55p1141c1801}}
+  - {type: indent, offset: 1042, content: 　, id: KR6s0129_T_001-bkkind106}
+  - {type: xml-element, offset: 1044, content: '', id: itemT55p1141c1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1801}}
+  - {type: line-break, offset: 1044, content: '', id: KR6s0129_T_001-1141c19, ed: T, 'n': 1141c19}
+  - {type: xml-element, offset: 1044, content: '', id: itemT55p1141c1901, name: item, role: open, attrs: {'xml:id': itemT55p1141c1901}}
+  - {type: variant, offset: 1048, length: 1, content: 抄, 甲: 疏}
+  - {type: indent, offset: 1051, content: 　, id: KR6s0129_T_001-bkkind107}
+  - {type: variant, offset: 1052, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1053, content: '', id: itemT55p1141c1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c1901}}
+  - {type: line-break, offset: 1053, content: '', id: KR6s0129_T_001-1141c20, ed: T, 'n': 1141c20}
+  - {type: xml-element, offset: 1053, content: '', id: itemT55p1141c2001, name: item, role: open, attrs: {'xml:id': itemT55p1141c2001}}
+  - {type: indent, offset: 1058, content: 　, id: KR6s0129_T_001-bkkind108}
+  - {type: xml-element, offset: 1060, content: '', id: itemT55p1141c2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2001}}
+  - {type: line-break, offset: 1060, content: '', id: KR6s0129_T_001-1141c21, ed: T, 'n': 1141c21}
+  - {type: xml-element, offset: 1060, content: '', id: itemT55p1141c2101, name: item, role: open, attrs: {'xml:id': itemT55p1141c2101}}
+  - {type: indent, offset: 1066, content: 　, id: KR6s0129_T_001-bkkind109}
+  - {type: xml-element, offset: 1068, content: '', id: itemT55p1141c2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2101}}
+  - {type: line-break, offset: 1068, content: '', id: KR6s0129_T_001-1141c22, ed: T, 'n': 1141c22}
+  - {type: xml-element, offset: 1068, content: '', id: itemT55p1141c2201, name: item, role: open, attrs: {'xml:id': itemT55p1141c2201}}
+  - {type: indent, offset: 1073, content: 　, id: KR6s0129_T_001-bkkind110}
+  - {type: xml-element, offset: 1075, content: '', id: itemT55p1141c2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2201}}
+  - {type: line-break, offset: 1075, content: '', id: KR6s0129_T_001-1141c23, ed: T, 'n': 1141c23}
+  - {type: xml-element, offset: 1075, content: '', id: itemT55p1141c2301, name: item, role: open, attrs: {'xml:id': itemT55p1141c2301}}
+  - {type: indent, offset: 1081, content: 　, id: KR6s0129_T_001-bkkind111}
+  - {type: xml-element, offset: 1083, content: '', id: itemT55p1141c2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2301}}
+  - {type: line-break, offset: 1083, content: '', id: KR6s0129_T_001-1141c24, ed: T, 'n': 1141c24}
+  - {type: xml-element, offset: 1083, content: '', id: itemT55p1141c2401, name: item, role: open, attrs: {'xml:id': itemT55p1141c2401}}
+  - {type: indent, offset: 1088, content: 　, id: KR6s0129_T_001-bkkind112}
+  - {type: xml-element, offset: 1090, content: '', id: itemT55p1141c2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2401}}
+  - {type: line-break, offset: 1090, content: '', id: KR6s0129_T_001-1141c25, ed: T, 'n': 1141c25}
+  - {type: xml-element, offset: 1090, content: '', id: itemT55p1141c2501, name: item, role: open, attrs: {'xml:id': itemT55p1141c2501}}
+  - {type: indent, offset: 1097, content: 　, id: KR6s0129_T_001-bkkind113}
+  - {type: xml-element, offset: 1099, content: '', id: itemT55p1141c2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2501}}
+  - {type: line-break, offset: 1099, content: '', id: KR6s0129_T_001-1141c26, ed: T, 'n': 1141c26}
+  - {type: xml-element, offset: 1099, content: '', id: itemT55p1141c2601, name: item, role: open, attrs: {'xml:id': itemT55p1141c2601}}
+  - {type: xml-element, offset: 1104, content: '', id: itemT55p1141c2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2601}}
+  - {type: line-break, offset: 1104, content: '', id: KR6s0129_T_001-1141c27, ed: T, 'n': 1141c27}
+  - {type: xml-element, offset: 1104, content: '', id: itemT55p1141c2701, name: item, role: open, attrs: {'xml:id': itemT55p1141c2701}}
+  - {type: indent, offset: 1112, content: 　, id: KR6s0129_T_001-bkkind114}
+  - {type: variant, offset: 1115, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1116, content: '', id: itemT55p1141c2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2701}}
+  - {type: line-break, offset: 1116, content: '', id: KR6s0129_T_001-1141c28, ed: T, 'n': 1141c28}
+  - {type: xml-element, offset: 1116, content: '', id: itemT55p1141c2801, name: item, role: open, attrs: {'xml:id': itemT55p1141c2801}}
+  - {type: indent, offset: 1121, content: 　, id: KR6s0129_T_001-bkkind115}
+  - {type: variant, offset: 1123, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1124, content: '', id: itemT55p1141c2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2801}}
+  - {type: line-break, offset: 1124, content: '', id: KR6s0129_T_001-1141c29, ed: T, 'n': 1141c29}
+  - {type: xml-element, offset: 1124, content: '', id: itemT55p1141c2901, name: item, role: open, attrs: {'xml:id': itemT55p1141c2901}}
+  - {type: variant, offset: 1128, length: 1, content: 九, 甲: 三}
+  - {type: indent, offset: 1130, content: 　, id: KR6s0129_T_001-bkkind116}
+  - {type: xml-element, offset: 1132, content: '', id: itemT55p1141c2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1141c2901}}
+  - {type: page-break, offset: 1132, content: '', id: KR6s0129_T_001-1142a, 'n': 1142a, ed: T, source_xml_id: T55.2181.1142a}
+  - {type: line-break, offset: 1132, content: '', id: KR6s0129_T_001-1142a01, ed: T, 'n': 1142a01}
+  - {type: xml-element, offset: 1132, content: '', id: itemT55p1142a0101, name: item, role: open, attrs: {'xml:id': itemT55p1142a0101}}
+  - {type: indent, offset: 1140, content: 　, id: KR6s0129_T_001-bkkind117}
+  - {type: xml-element, offset: 1142, content: '', id: itemT55p1142a0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0101}}
+  - {type: line-break, offset: 1142, content: '', id: KR6s0129_T_001-1142a02, ed: T, 'n': 1142a02}
+  - {type: xml-element, offset: 1142, content: '', id: itemT55p1142a0201, name: item, role: open, attrs: {'xml:id': itemT55p1142a0201}}
+  - {type: xml-element, offset: 1147, content: '', id: itemT55p1142a0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0201}}
+  - {type: line-break, offset: 1147, content: '', id: KR6s0129_T_001-1142a03, ed: T, 'n': 1142a03}
+  - {type: xml-element, offset: 1147, content: '', id: itemT55p1142a0301, name: item, role: open, attrs: {'xml:id': itemT55p1142a0301}}
+  - {type: indent, offset: 1154, content: 　, id: KR6s0129_T_001-bkkind118}
+  - {type: variant, offset: 1157, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1158, content: '', id: itemT55p1142a0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0301}}
+  - {type: line-break, offset: 1158, content: '', id: KR6s0129_T_001-1142a04, ed: T, 'n': 1142a04}
+  - {type: xml-element, offset: 1158, content: '', id: itemT55p1142a0401, name: item, role: open, attrs: {'xml:id': itemT55p1142a0401}}
+  - {type: indent, offset: 1163, content: 　, id: KR6s0129_T_001-bkkind119}
+  - {type: variant, offset: 1166, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1167, content: '', id: itemT55p1142a0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0401}}
+  - {type: line-break, offset: 1167, content: '', id: KR6s0129_T_001-1142a05, ed: T, 'n': 1142a05}
+  - {type: xml-element, offset: 1167, content: '', id: itemT55p1142a0501, name: item, role: open, attrs: {'xml:id': itemT55p1142a0501}}
+  - {type: indent, offset: 1172, content: 　, id: KR6s0129_T_001-bkkind120}
+  - {type: variant, offset: 1174, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1175, content: '', id: itemT55p1142a0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0501}}
+  - {type: line-break, offset: 1175, content: '', id: KR6s0129_T_001-1142a06, ed: T, 'n': 1142a06}
+  - {type: xml-element, offset: 1175, content: '', id: itemT55p1142a0601, name: item, role: open, attrs: {'xml:id': itemT55p1142a0601}}
+  - {type: xml-element, offset: 1182, content: '', id: KR6s0129_T_001-bkkxmlele18, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1182, length: 7, content: 分本末為十九卷, 甲: ''}
+  - {type: xml-element, offset: 1189, content: '', id: KR6s0129_T_001-bkkxmlele19, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1189, content: 　, id: KR6s0129_T_001-bkkind121}
+  - {type: variant, offset: 1190, length: 2, content: 方述, 甲: 芳}
+  - {type: xml-element, offset: 1192, content: '', id: itemT55p1142a0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0601}}
+  - {type: line-break, offset: 1192, content: '', id: KR6s0129_T_001-1142a07, ed: T, 'n': 1142a07}
+  - {type: xml-element, offset: 1192, content: '', id: itemT55p1142a0701, name: item, role: open, attrs: {'xml:id': itemT55p1142a0701}}
+  - {type: indent, offset: 1199, content: 　, id: KR6s0129_T_001-bkkind122}
+  - {type: xml-element, offset: 1201, content: '', id: itemT55p1142a0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0701}}
+  - {type: line-break, offset: 1201, content: '', id: KR6s0129_T_001-1142a08, ed: T, 'n': 1142a08}
+  - {type: xml-element, offset: 1201, content: '', id: itemT55p1142a0801, name: item, role: open, attrs: {'xml:id': itemT55p1142a0801}}
+  - {type: indent, offset: 1208, content: 　, id: KR6s0129_T_001-bkkind123}
+  - {type: variant, offset: 1211, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1212, content: '', id: itemT55p1142a0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0801}}
+  - {type: line-break, offset: 1212, content: '', id: KR6s0129_T_001-1142a09, ed: T, 'n': 1142a09}
+  - {type: xml-element, offset: 1212, content: '', id: itemT55p1142a0901, name: item, role: open, attrs: {'xml:id': itemT55p1142a0901}}
+  - {type: variant, offset: 1212, length: 8, content: 同論疏十卷　玄範撰, 甲: 同論疏十六卷靈携}
+  - {type: indent, offset: 1217, content: 　, id: KR6s0129_T_001-bkkind124}
+  - {type: variant, offset: 1219, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1220, content: '', id: itemT55p1142a0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a0901}}
+  - {type: line-break, offset: 1220, content: '', id: KR6s0129_T_001-1142a10, ed: T, 'n': 1142a10}
+  - {type: xml-element, offset: 1220, content: '', id: itemT55p1142a1001, name: item, role: open, attrs: {'xml:id': itemT55p1142a1001}}
+  - {type: variant, offset: 1220, length: 8, content: 同論疏十六卷　靈携＝俊【甲】携【大】，俊【甲】携俊, 甲: 同論疏十卷玄範撰}
+  - {type: indent, offset: 1226, content: 　, id: KR6s0129_T_001-bkkind125}
+  - {type: variant, offset: 1227, length: 1, content: 携, 甲: 俊}
+  - {type: xml-element, offset: 1228, content: '', id: itemT55p1142a1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1001}}
+  - {type: line-break, offset: 1228, content: '', id: KR6s0129_T_001-1142a11, ed: T, 'n': 1142a11}
+  - {type: xml-element, offset: 1228, content: '', id: itemT55p1142a1101, name: item, role: open, attrs: {'xml:id': itemT55p1142a1101}}
+  - {type: xml-element, offset: 1234, content: '', id: KR6s0129_T_001-bkkxmlele20, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1234, length: 3, content: 云述記, 甲: ''}
+  - {type: xml-element, offset: 1237, content: '', id: KR6s0129_T_001-bkkxmlele21, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1237, content: 　, id: KR6s0129_T_001-bkkind126}
+  - {type: variant, offset: 1239, length: 1, content: 述, 甲: ''}
+  - {type: xml-element, offset: 1240, content: '', id: itemT55p1142a1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1101}}
+  - {type: line-break, offset: 1240, content: '', id: KR6s0129_T_001-1142a12, ed: T, 'n': 1142a12}
+  - {type: xml-element, offset: 1240, content: '', id: itemT55p1142a1201, name: item, role: open, attrs: {'xml:id': itemT55p1142a1201}}
+  - {type: variant, offset: 1245, length: 1, content: 疏, 甲: 述記}
+  - {type: indent, offset: 1248, content: 　, id: KR6s0129_T_001-bkkind127}
+  - {type: variant, offset: 1248, length: 2, content: 大乘, 甲: ''}
+  - {type: variant, offset: 1251, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1252, content: '', id: itemT55p1142a1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1201}}
+  - {type: line-break, offset: 1252, content: '', id: KR6s0129_T_001-1142a13, ed: T, 'n': 1142a13}
+  - {type: xml-element, offset: 1252, content: '', id: itemT55p1142a1301, name: item, role: open, attrs: {'xml:id': itemT55p1142a1301}}
+  - {type: indent, offset: 1257, content: 　, id: KR6s0129_T_001-bkkind128}
+  - {type: xml-element, offset: 1259, content: '', id: itemT55p1142a1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1301}}
+  - {type: line-break, offset: 1259, content: '', id: KR6s0129_T_001-1142a14, ed: T, 'n': 1142a14}
+  - {type: xml-element, offset: 1259, content: '', id: itemT55p1142a1401, name: item, role: open, attrs: {'xml:id': itemT55p1142a1401}}
+  - {type: indent, offset: 1267, content: 　, id: KR6s0129_T_001-bkkind129}
+  - {type: variant, offset: 1267, length: 2, content: 大乘, 甲: ''}
+  - {type: variant, offset: 1269, length: 1, content: 基, 甲: 基興福寺藏板}
+  - {type: variant, offset: 1270, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1271, content: '', id: itemT55p1142a1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1401}}
+  - {type: line-break, offset: 1271, content: '', id: KR6s0129_T_001-1142a15, ed: T, 'n': 1142a15}
+  - {type: xml-element, offset: 1271, content: '', id: itemT55p1142a1501, name: item, role: open, attrs: {'xml:id': itemT55p1142a1501}}
+  - {type: variant, offset: 1273, length: 1, content: 疏, 甲: 略疏}
+  - {type: xml-element, offset: 1278, content: '', id: KR6s0129_T_001-bkkxmlele22, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1278, length: 5, content: 云釋瑜伽記, 甲: ''}
+  - {type: xml-element, offset: 1283, content: '', id: KR6s0129_T_001-bkkxmlele23, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1283, content: 　, id: KR6s0129_T_001-bkkind130}
+  - {type: xml-element, offset: 1285, content: '', id: itemT55p1142a1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1501}}
+  - {type: line-break, offset: 1285, content: '', id: KR6s0129_T_001-1142a16, ed: T, 'n': 1142a16}
+  - {type: xml-element, offset: 1285, content: '', id: itemT55p1142a1601, name: item, role: open, attrs: {'xml:id': itemT55p1142a1601}}
+  - {type: indent, offset: 1292, content: 　, id: KR6s0129_T_001-bkkind131}
+  - {type: variant, offset: 1292, length: 3, content: 景法師, 甲: 憬興}
+  - {type: xml-element, offset: 1295, content: '', id: itemT55p1142a1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1601}}
+  - {type: line-break, offset: 1295, content: '', id: KR6s0129_T_001-1142a17, ed: T, 'n': 1142a17}
+  - {type: xml-element, offset: 1295, content: '', id: itemT55p1142a1701, name: item, role: open, attrs: {'xml:id': itemT55p1142a1701}}
+  - {type: variant, offset: 1296, length: 1, content: 論, 甲: 論疏}
+  - {type: variant, offset: 1299, length: 1, content: 六, 甲: 五}
+  - {type: indent, offset: 1301, content: 　, id: KR6s0129_T_001-bkkind132}
+  - {type: variant, offset: 1301, length: 2, content: 璟興, 甲: 圓測}
+  - {type: variant, offset: 1303, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1304, content: '', id: itemT55p1142a1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1701}}
+  - {type: line-break, offset: 1304, content: '', id: KR6s0129_T_001-1142a18, ed: T, 'n': 1142a18}
+  - {type: xml-element, offset: 1304, content: '', id: itemT55p1142a1801, name: item, role: open, attrs: {'xml:id': itemT55p1142a1801}}
+  - {type: indent, offset: 1312, content: 　, id: KR6s0129_T_001-bkkind133}
+  - {type: variant, offset: 1314, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1315, content: '', id: itemT55p1142a1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1801}}
+  - {type: line-break, offset: 1315, content: '', id: KR6s0129_T_001-1142a19, ed: T, 'n': 1142a19}
+  - {type: xml-element, offset: 1315, content: '', id: itemT55p1142a1901, name: item, role: open, attrs: {'xml:id': itemT55p1142a1901}}
+  - {type: indent, offset: 1322, content: 　, id: KR6s0129_T_001-bkkind134}
+  - {type: variant, offset: 1324, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1325, content: '', id: itemT55p1142a1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a1901}}
+  - {type: line-break, offset: 1325, content: '', id: KR6s0129_T_001-1142a20, ed: T, 'n': 1142a20}
+  - {type: xml-element, offset: 1325, content: '', id: itemT55p1142a2001, name: item, role: open, attrs: {'xml:id': itemT55p1142a2001}}
+  - {type: xml-element, offset: 1331, content: '', id: KR6s0129_T_001-bkkxmlele24, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1331, length: 6, content: 云相應論音義, 甲: ''}
+  - {type: xml-element, offset: 1337, content: '', id: KR6s0129_T_001-bkkxmlele25, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1337, content: 　, id: KR6s0129_T_001-bkkind135}
+  - {type: xml-element, offset: 1342, content: '', id: itemT55p1142a2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2001}}
+  - {type: line-break, offset: 1342, content: '', id: KR6s0129_T_001-1142a21, ed: T, 'n': 1142a21}
+  - {type: xml-element, offset: 1342, content: '', id: itemT55p1142a2101, name: item, role: open, attrs: {'xml:id': itemT55p1142a2101}}
+  - {type: variant, offset: 1342, length: 8, content: 同論文義次第一卷, 甲: 同論略頌二卷真興}
+  - {type: xml-element, offset: 1350, content: '', id: itemT55p1142a2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2101}}
+  - {type: line-break, offset: 1350, content: '', id: KR6s0129_T_001-1142a22, ed: T, 'n': 1142a22}
+  - {type: xml-element, offset: 1350, content: '', id: itemT55p1142a2201, name: item, role: open, attrs: {'xml:id': itemT55p1142a2201}}
+  - {type: variant, offset: 1350, length: 8, content: 同論略頌二卷　真興, 甲: 同論文義次第一卷}
+  - {type: indent, offset: 1356, content: 　, id: KR6s0129_T_001-bkkind136}
+  - {type: variant, offset: 1358, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1359, content: '', id: itemT55p1142a2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2201}}
+  - {type: line-break, offset: 1359, content: '', id: KR6s0129_T_001-1142a23, ed: T, 'n': 1142a23}
+  - {type: xml-element, offset: 1359, content: '', id: itemT55p1142a2301, name: item, role: open, attrs: {'xml:id': itemT55p1142a2301}}
+  - {type: indent, offset: 1367, content: 　, id: KR6s0129_T_001-bkkind137}
+  - {type: xml-element, offset: 1369, content: '', id: itemT55p1142a2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2301}}
+  - {type: line-break, offset: 1369, content: '', id: KR6s0129_T_001-1142a24, ed: T, 'n': 1142a24}
+  - {type: xml-element, offset: 1369, content: '', id: itemT55p1142a2401, name: item, role: open, attrs: {'xml:id': itemT55p1142a2401}}
+  - {type: xml-element, offset: 1375, content: '', id: itemT55p1142a2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2401}}
+  - {type: line-break, offset: 1375, content: '', id: KR6s0129_T_001-1142a25, ed: T, 'n': 1142a25}
+  - {type: xml-element, offset: 1375, content: '', id: itemT55p1142a2501, name: item, role: open, attrs: {'xml:id': itemT55p1142a2501}}
+  - {type: indent, offset: 1381, content: 　, id: KR6s0129_T_001-bkkind138}
+  - {type: xml-element, offset: 1383, content: '', id: itemT55p1142a2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2501}}
+  - {type: line-break, offset: 1383, content: '', id: KR6s0129_T_001-1142a26, ed: T, 'n': 1142a26}
+  - {type: xml-element, offset: 1383, content: '', id: itemT55p1142a2601, name: item, role: open, attrs: {'xml:id': itemT55p1142a2601}}
+  - {type: indent, offset: 1389, content: 　, id: KR6s0129_T_001-bkkind139}
+  - {type: xml-element, offset: 1391, content: '', id: itemT55p1142a2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2601}}
+  - {type: line-break, offset: 1391, content: '', id: KR6s0129_T_001-1142a27, ed: T, 'n': 1142a27}
+  - {type: xml-element, offset: 1391, content: '', id: itemT55p1142a2701, name: item, role: open, attrs: {'xml:id': itemT55p1142a2701}}
+  - {type: indent, offset: 1398, content: 　, id: KR6s0129_T_001-bkkind140}
+  - {type: xml-element, offset: 1400, content: '', id: itemT55p1142a2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2701}}
+  - {type: line-break, offset: 1400, content: '', id: KR6s0129_T_001-1142a28, ed: T, 'n': 1142a28}
+  - {type: xml-element, offset: 1400, content: '', id: itemT55p1142a2801, name: item, role: open, attrs: {'xml:id': itemT55p1142a2801}}
+  - {type: indent, offset: 1406, content: 　, id: KR6s0129_T_001-bkkind141}
+  - {type: xml-element, offset: 1408, content: '', id: itemT55p1142a2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2801}}
+  - {type: line-break, offset: 1408, content: '', id: KR6s0129_T_001-1142a29, ed: T, 'n': 1142a29}
+  - {type: xml-element, offset: 1408, content: '', id: itemT55p1142a2901, name: item, role: open, attrs: {'xml:id': itemT55p1142a2901}}
+  - {type: indent, offset: 1413, content: 　, id: KR6s0129_T_001-bkkind142}
+  - {type: xml-element, offset: 1415, content: '', id: itemT55p1142a2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142a2901}}
+  - {type: page-break, offset: 1415, content: '', id: KR6s0129_T_001-1142b, 'n': 1142b, ed: T, source_xml_id: T55.2181.1142b}
+  - {type: line-break, offset: 1415, content: '', id: KR6s0129_T_001-1142b01, ed: T, 'n': 1142b01}
+  - {type: xml-element, offset: 1415, content: '', id: itemT55p1142b0101, name: item, role: open, attrs: {'xml:id': itemT55p1142b0101}}
+  - {type: indent, offset: 1420, content: 　, id: KR6s0129_T_001-bkkind143}
+  - {type: xml-element, offset: 1422, content: '', id: itemT55p1142b0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0101}}
+  - {type: line-break, offset: 1422, content: '', id: KR6s0129_T_001-1142b02, ed: T, 'n': 1142b02}
+  - {type: xml-element, offset: 1422, content: '', id: itemT55p1142b0201, name: item, role: open, attrs: {'xml:id': itemT55p1142b0201}}
+  - {type: indent, offset: 1428, content: 　, id: KR6s0129_T_001-bkkind144}
+  - {type: xml-element, offset: 1430, content: '', id: itemT55p1142b0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0201}}
+  - {type: line-break, offset: 1430, content: '', id: KR6s0129_T_001-1142b03, ed: T, 'n': 1142b03}
+  - {type: xml-element, offset: 1430, content: '', id: itemT55p1142b0301, name: item, role: open, attrs: {'xml:id': itemT55p1142b0301}}
+  - {type: indent, offset: 1435, content: 　, id: KR6s0129_T_001-bkkind145}
+  - {type: xml-element, offset: 1437, content: '', id: itemT55p1142b0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0301}}
+  - {type: line-break, offset: 1437, content: '', id: KR6s0129_T_001-1142b04, ed: T, 'n': 1142b04}
+  - {type: xml-element, offset: 1437, content: '', id: itemT55p1142b0401, name: item, role: open, attrs: {'xml:id': itemT55p1142b0401}}
+  - {type: variant, offset: 1441, length: 1, content: 疏, 甲: 述記}
+  - {type: indent, offset: 1444, content: 　, id: KR6s0129_T_001-bkkind146}
+  - {type: variant, offset: 1447, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1448, content: '', id: itemT55p1142b0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0401}}
+  - {type: line-break, offset: 1448, content: '', id: KR6s0129_T_001-1142b05, ed: T, 'n': 1142b05}
+  - {type: xml-element, offset: 1448, content: '', id: itemT55p1142b0501, name: item, role: open, attrs: {'xml:id': itemT55p1142b0501}}
+  - {type: indent, offset: 1454, content: 　, id: KR6s0129_T_001-bkkind147}
+  - {type: xml-element, offset: 1456, content: '', id: itemT55p1142b0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0501}}
+  - {type: line-break, offset: 1456, content: '', id: KR6s0129_T_001-1142b06, ed: T, 'n': 1142b06}
+  - {type: xml-element, offset: 1456, content: '', id: itemT55p1142b0601, name: item, role: open, attrs: {'xml:id': itemT55p1142b0601}}
+  - {type: xml-element, offset: 1462, content: '', id: KR6s0129_T_001-bkkxmlele26, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1462, length: 4, content: 亦云料簡, 甲: ''}
+  - {type: xml-element, offset: 1466, content: '', id: KR6s0129_T_001-bkkxmlele27, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1466, content: 　, id: KR6s0129_T_001-bkkind148}
+  - {type: xml-element, offset: 1468, content: '', id: itemT55p1142b0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0601}}
+  - {type: line-break, offset: 1468, content: '', id: KR6s0129_T_001-1142b07, ed: T, 'n': 1142b07}
+  - {type: xml-element, offset: 1468, content: '', id: itemT55p1142b0701, name: item, role: open, attrs: {'xml:id': itemT55p1142b0701}}
+  - {type: variant, offset: 1472, length: 1, content: 三, 甲: 二}
+  - {type: xml-element, offset: 1474, content: '', id: KR6s0129_T_001-bkkxmlele28, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1474, length: 4, content: 分為五卷, 甲: ''}
+  - {type: xml-element, offset: 1478, content: '', id: KR6s0129_T_001-bkkxmlele29, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1478, content: 　, id: KR6s0129_T_001-bkkind149}
+  - {type: xml-element, offset: 1480, content: '', id: itemT55p1142b0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0701}}
+  - {type: line-break, offset: 1480, content: '', id: KR6s0129_T_001-1142b08, ed: T, 'n': 1142b08}
+  - {type: xml-element, offset: 1480, content: '', id: itemT55p1142b0801, name: item, role: open, attrs: {'xml:id': itemT55p1142b0801}}
+  - {type: xml-element, offset: 1486, content: '', id: itemT55p1142b0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0801}}
+  - {type: line-break, offset: 1486, content: '', id: KR6s0129_T_001-1142b09, ed: T, 'n': 1142b09}
+  - {type: xml-element, offset: 1486, content: '', id: itemT55p1142b0901, name: item, role: open, attrs: {'xml:id': itemT55p1142b0901}}
+  - {type: xml-element, offset: 1492, content: '', id: itemT55p1142b0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b0901}}
+  - {type: line-break, offset: 1492, content: '', id: KR6s0129_T_001-1142b10, ed: T, 'n': 1142b10}
+  - {type: xml-element, offset: 1492, content: '', id: itemT55p1142b1001, name: item, role: open, attrs: {'xml:id': itemT55p1142b1001}}
+  - {type: indent, offset: 1498, content: 　, id: KR6s0129_T_001-bkkind150}
+  - {type: variant, offset: 1500, length: 1, content: 述, 甲: ''}
+  - {type: xml-element, offset: 1501, content: '', id: itemT55p1142b1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1001}}
+  - {type: line-break, offset: 1501, content: '', id: KR6s0129_T_001-1142b11, ed: T, 'n': 1142b11}
+  - {type: xml-element, offset: 1501, content: '', id: itemT55p1142b1101, name: item, role: open, attrs: {'xml:id': itemT55p1142b1101}}
+  - {type: indent, offset: 1507, content: 　, id: KR6s0129_T_001-bkkind151}
+  - {type: variant, offset: 1509, length: 2, content: 沙門, 甲: 寺}
+  - {type: xml-element, offset: 1513, content: '', id: itemT55p1142b1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1101}}
+  - {type: line-break, offset: 1513, content: '', id: KR6s0129_T_001-1142b12, ed: T, 'n': 1142b12}
+  - {type: xml-element, offset: 1513, content: '', id: itemT55p1142b1201, name: item, role: open, attrs: {'xml:id': itemT55p1142b1201}}
+  - {type: indent, offset: 1518, content: 　, id: KR6s0129_T_001-bkkind152}
+  - {type: variant, offset: 1520, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1521, content: '', id: itemT55p1142b1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1201}}
+  - {type: line-break, offset: 1521, content: '', id: KR6s0129_T_001-1142b13, ed: T, 'n': 1142b13}
+  - {type: xml-element, offset: 1521, content: '', id: itemT55p1142b1301, name: item, role: open, attrs: {'xml:id': itemT55p1142b1301}}
+  - {type: variant, offset: 1523, length: 1, content: 道, 甲: 噵}
+  - {type: punctuation, offset: 1524, content: □, id: KR6s0129_T_001-bkkpn3}
+  - {type: variant, offset: 1524, length: 1, content: □卷, 甲: ''}
+  - {type: indent, offset: 1525, content: 　, id: KR6s0129_T_001-bkkind153}
+  - {type: xml-element, offset: 1528, content: '', id: itemT55p1142b1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1301}}
+  - {type: line-break, offset: 1528, content: '', id: KR6s0129_T_001-1142b14, ed: T, 'n': 1142b14}
+  - {type: xml-element, offset: 1528, content: '', id: itemT55p1142b1401, name: item, role: open, attrs: {'xml:id': itemT55p1142b1401}}
+  - {type: indent, offset: 1533, content: 　, id: KR6s0129_T_001-bkkind154}
+  - {type: variant, offset: 1533, length: 1, content: 惠, 甲: 慧}
+  - {type: xml-element, offset: 1535, content: '', id: itemT55p1142b1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1401}}
+  - {type: line-break, offset: 1535, content: '', id: KR6s0129_T_001-1142b15, ed: T, 'n': 1142b15}
+  - {type: xml-element, offset: 1535, content: '', id: itemT55p1142b1501, name: item, role: open, attrs: {'xml:id': itemT55p1142b1501}}
+  - {type: xml-element, offset: 1542, content: '', id: KR6s0129_T_001-bkkxmlele30, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 1546, content: '', id: KR6s0129_T_001-bkkxmlele31, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1546, content: 　, id: KR6s0129_T_001-bkkind155}
+  - {type: xml-element, offset: 1548, content: '', id: itemT55p1142b1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1501}}
+  - {type: line-break, offset: 1548, content: '', id: KR6s0129_T_001-1142b16, ed: T, 'n': 1142b16}
+  - {type: xml-element, offset: 1548, content: '', id: itemT55p1142b1601, name: item, role: open, attrs: {'xml:id': itemT55p1142b1601}}
+  - {type: variant, offset: 1550, length: 1, content: 集, 甲: 要集}
+  - {type: indent, offset: 1554, content: 　, id: KR6s0129_T_001-bkkind156}
+  - {type: xml-element, offset: 1556, content: '', id: itemT55p1142b1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1601}}
+  - {type: line-break, offset: 1556, content: '', id: KR6s0129_T_001-1142b17, ed: T, 'n': 1142b17}
+  - {type: xml-element, offset: 1556, content: '', id: itemT55p1142b1701, name: item, role: open, attrs: {'xml:id': itemT55p1142b1701}}
+  - {type: indent, offset: 1564, content: 　, id: KR6s0129_T_001-bkkind157}
+  - {type: xml-element, offset: 1566, content: '', id: itemT55p1142b1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1701}}
+  - {type: line-break, offset: 1566, content: '', id: KR6s0129_T_001-1142b18, ed: T, 'n': 1142b18}
+  - {type: xml-element, offset: 1566, content: '', id: itemT55p1142b1801, name: item, role: open, attrs: {'xml:id': itemT55p1142b1801}}
+  - {type: indent, offset: 1573, content: 　, id: KR6s0129_T_001-bkkind158}
+  - {type: xml-element, offset: 1575, content: '', id: itemT55p1142b1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1801}}
+  - {type: line-break, offset: 1575, content: '', id: KR6s0129_T_001-1142b19, ed: T, 'n': 1142b19}
+  - {type: xml-element, offset: 1575, content: '', id: itemT55p1142b1901, name: item, role: open, attrs: {'xml:id': itemT55p1142b1901}}
+  - {type: indent, offset: 1581, content: 　, id: KR6s0129_T_001-bkkind159}
+  - {type: xml-element, offset: 1583, content: '', id: itemT55p1142b1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b1901}}
+  - {type: line-break, offset: 1583, content: '', id: KR6s0129_T_001-1142b20, ed: T, 'n': 1142b20}
+  - {type: xml-element, offset: 1583, content: '', id: itemT55p1142b2001, name: item, role: open, attrs: {'xml:id': itemT55p1142b2001}}
+  - {type: indent, offset: 1589, content: 　, id: KR6s0129_T_001-bkkind160}
+  - {type: xml-element, offset: 1591, content: '', id: itemT55p1142b2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2001}}
+  - {type: line-break, offset: 1591, content: '', id: KR6s0129_T_001-1142b21, ed: T, 'n': 1142b21}
+  - {type: xml-element, offset: 1591, content: '', id: itemT55p1142b2101, name: item, role: open, attrs: {'xml:id': itemT55p1142b2101}}
+  - {type: indent, offset: 1600, content: 　, id: KR6s0129_T_001-bkkind161}
+  - {type: xml-element, offset: 1602, content: '', id: itemT55p1142b2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2101}}
+  - {type: line-break, offset: 1602, content: '', id: KR6s0129_T_001-1142b22, ed: T, 'n': 1142b22}
+  - {type: xml-element, offset: 1602, content: '', id: itemT55p1142b2201, name: item, role: open, attrs: {'xml:id': itemT55p1142b2201}}
+  - {type: xml-element, offset: 1609, content: '', id: KR6s0129_T_001-bkkxmlele32, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1609, length: 3, content: 云別抄, 甲: ''}
+  - {type: xml-element, offset: 1612, content: '', id: KR6s0129_T_001-bkkxmlele33, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1612, content: 　, id: KR6s0129_T_001-bkkind162}
+  - {type: xml-element, offset: 1614, content: '', id: itemT55p1142b2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2201}}
+  - {type: line-break, offset: 1614, content: '', id: KR6s0129_T_001-1142b23, ed: T, 'n': 1142b23}
+  - {type: xml-element, offset: 1614, content: '', id: itemT55p1142b2301, name: item, role: open, attrs: {'xml:id': itemT55p1142b2301}}
+  - {type: xml-element, offset: 1621, content: '', id: KR6s0129_T_001-bkkxmlele34, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1621, length: 3, content: 廿四張, 甲: ''}
+  - {type: substitution, offset: 1621, original: 廿, replacement: 草, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3861}}
+  - {type: xml-element, offset: 1624, content: '', id: KR6s0129_T_001-bkkxmlele35, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1624, content: 　, id: KR6s0129_T_001-bkkind163}
+  - {type: variant, offset: 1624, length: 2, content: 東都, 甲: ''}
+  - {type: xml-element, offset: 1631, content: '', id: itemT55p1142b2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2301}}
+  - {type: line-break, offset: 1631, content: '', id: KR6s0129_T_001-1142b24, ed: T, 'n': 1142b24}
+  - {type: xml-element, offset: 1631, content: '', id: itemT55p1142b2401, name: item, role: open, attrs: {'xml:id': itemT55p1142b2401}}
+  - {type: indent, offset: 1638, content: 　, id: KR6s0129_T_001-bkkind164}
+  - {type: xml-element, offset: 1640, content: '', id: itemT55p1142b2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2401}}
+  - {type: line-break, offset: 1640, content: '', id: KR6s0129_T_001-1142b25, ed: T, 'n': 1142b25}
+  - {type: xml-element, offset: 1640, content: '', id: itemT55p1142b2501, name: item, role: open, attrs: {'xml:id': itemT55p1142b2501}}
+  - {type: indent, offset: 1646, content: 　, id: KR6s0129_T_001-bkkind165}
+  - {type: xml-element, offset: 1648, content: '', id: itemT55p1142b2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2501}}
+  - {type: line-break, offset: 1648, content: '', id: KR6s0129_T_001-1142b26, ed: T, 'n': 1142b26}
+  - {type: xml-element, offset: 1648, content: '', id: itemT55p1142b2601, name: item, role: open, attrs: {'xml:id': itemT55p1142b2601}}
+  - {type: xml-element, offset: 1654, content: '', id: KR6s0129_T_001-bkkxmlele36, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1654, length: 7, content: 或分本末為十卷, 甲: ''}
+  - {type: xml-element, offset: 1661, content: '', id: KR6s0129_T_001-bkkxmlele37, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1661, content: 　, id: KR6s0129_T_001-bkkind166}
+  - {type: variant, offset: 1661, length: 1, content: 邑, 甲: 道邑}
+  - {type: variant, offset: 1662, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1663, content: '', id: itemT55p1142b2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2601}}
+  - {type: line-break, offset: 1663, content: '', id: KR6s0129_T_001-1142b27, ed: T, 'n': 1142b27}
+  - {type: xml-element, offset: 1663, content: '', id: itemT55p1142b2701, name: item, role: open, attrs: {'xml:id': itemT55p1142b2701}}
+  - {type: variant, offset: 1668, length: 2, content: 三卷, 甲: ''}
+  - {type: indent, offset: 1670, content: 　, id: KR6s0129_T_001-bkkind167}
+  - {type: xml-element, offset: 1670, content: '', id: KR6s0129_T_001-bkkxmlele38, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1670, length: 2, content: 亦直, 甲: 受真}
+  - {type: xml-element, offset: 1675, content: '', id: KR6s0129_T_001-bkkxmlele39, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 1675, content: '', id: itemT55p1142b2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2701}}
+  - {type: line-break, offset: 1675, content: '', id: KR6s0129_T_001-1142b28, ed: T, 'n': 1142b28}
+  - {type: xml-element, offset: 1675, content: '', id: itemT55p1142b2801, name: item, role: open, attrs: {'xml:id': itemT55p1142b2801}}
+  - {type: variant, offset: 1679, length: 1, content: 鈔, 甲: 抄}
+  - {type: xml-element, offset: 1682, content: '', id: KR6s0129_T_001-bkkxmlele40, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1684, length: 1, content: 直, 甲: 真}
+  - {type: variant, offset: 1688, length: 1, content: 在, 甲: 有}
+  - {type: variant, offset: 1695, length: 1, content: 尺, 甲: 釋}
+  - {type: variant, offset: 1699, length: 1, content: 以, 甲: 已}
+  - {type: xml-element, offset: 1701, content: '', id: KR6s0129_T_001-bkkxmlele41, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 1701, content: '', id: itemT55p1142b2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2801}}
+  - {type: line-break, offset: 1701, content: '', id: KR6s0129_T_001-1142b29, ed: T, 'n': 1142b29}
+  - {type: xml-element, offset: 1701, content: '', id: itemT55p1142b2901, name: item, role: open, attrs: {'xml:id': itemT55p1142b2901}}
+  - {type: xml-element, offset: 1710, content: '', id: itemT55p1142b2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142b2901}}
+  - {type: page-break, offset: 1710, content: '', id: KR6s0129_T_001-1142c, 'n': 1142c, ed: T, source_xml_id: T55.2181.1142c}
+  - {type: line-break, offset: 1710, content: '', id: KR6s0129_T_001-1142c01, ed: T, 'n': 1142c01}
+  - {type: xml-element, offset: 1710, content: '', id: itemT55p1142c0101, name: item, role: open, attrs: {'xml:id': itemT55p1142c0101}}
+  - {type: xml-element, offset: 1717, content: '', id: KR6s0129_T_001-bkkxmlele42, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1717, length: 6, content: 調本有云可詳, 甲: ''}
+  - {type: xml-element, offset: 1723, content: '', id: KR6s0129_T_001-bkkxmlele43, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1723, content: 　, id: KR6s0129_T_001-bkkind168}
+  - {type: variant, offset: 1725, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1726, content: '', id: itemT55p1142c0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0101}}
+  - {type: line-break, offset: 1726, content: '', id: KR6s0129_T_001-1142c02, ed: T, 'n': 1142c02}
+  - {type: xml-element, offset: 1726, content: '', id: itemT55p1142c0201, name: item, role: open, attrs: {'xml:id': itemT55p1142c0201}}
+  - {type: variant, offset: 1726, length: 9, content: 同論義演十三卷＋（或五）細註【甲】卷【大】，卷或五【甲】卷卷或五　如理＝同上【甲】如理【大】，同上【甲】如理同上, 甲: 同論談微抄五卷同上}
+  - {type: variant, offset: 1732, length: 1, content: 卷, 甲: 卷或五}
+  - {type: indent, offset: 1733, content: 　, id: KR6s0129_T_001-bkkind169}
+  - {type: variant, offset: 1733, length: 2, content: 如理, 甲: 同上}
+  - {type: xml-element, offset: 1735, content: '', id: itemT55p1142c0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0201}}
+  - {type: line-break, offset: 1735, content: '', id: KR6s0129_T_001-1142c03, ed: T, 'n': 1142c03}
+  - {type: xml-element, offset: 1735, content: '', id: itemT55p1142c0301, name: item, role: open, attrs: {'xml:id': itemT55p1142c0301}}
+  - {type: variant, offset: 1735, length: 9, content: 同論談微抄五卷＋（或十三）【甲】卷【大】，卷或十三【甲】卷卷或十三　如理＝同上【甲】如理【大】，同上【甲】同上, 甲: 同論義演十三卷如理}
+  - {type: variant, offset: 1741, length: 1, content: 卷, 甲: 卷或十三}
+  - {type: indent, offset: 1742, content: 　, id: KR6s0129_T_001-bkkind170}
+  - {type: xml-element, offset: 1744, content: '', id: itemT55p1142c0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0301}}
+  - {type: line-break, offset: 1744, content: '', id: KR6s0129_T_001-1142c04, ed: T, 'n': 1142c04}
+  - {type: xml-element, offset: 1744, content: '', id: itemT55p1142c0401, name: item, role: open, attrs: {'xml:id': itemT55p1142c0401}}
+  - {type: xml-element, offset: 1750, content: '', id: KR6s0129_T_001-bkkxmlele44, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1760, length: 1, content: 樸, 甲: 撲}
+  - {type: substitution, offset: 1760, original: 樸, replacement: 朴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3880}}
+  - {type: variant, offset: 1761, length: 1, content: 楊, 甲: 陽}
+  - {type: variant, offset: 1762, length: 1, content: 寺, 甲: ''}
+  - {type: xml-element, offset: 1769, content: '', id: KR6s0129_T_001-bkkxmlele45, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 1769, content: '', id: itemT55p1142c0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0401}}
+  - {type: line-break, offset: 1769, content: '', id: KR6s0129_T_001-1142c05, ed: T, 'n': 1142c05}
+  - {type: xml-element, offset: 1769, content: '', id: itemT55p1142c0501, name: item, role: open, attrs: {'xml:id': itemT55p1142c0501}}
+  - {type: indent, offset: 1775, content: 　, id: KR6s0129_T_001-bkkind171}
+  - {type: xml-element, offset: 1777, content: '', id: itemT55p1142c0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0501}}
+  - {type: line-break, offset: 1777, content: '', id: KR6s0129_T_001-1142c06, ed: T, 'n': 1142c06}
+  - {type: xml-element, offset: 1777, content: '', id: itemT55p1142c0601, name: item, role: open, attrs: {'xml:id': itemT55p1142c0601}}
+  - {type: indent, offset: 1783, content: 　, id: KR6s0129_T_001-bkkind172}
+  - {type: xml-element, offset: 1785, content: '', id: itemT55p1142c0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0601}}
+  - {type: line-break, offset: 1785, content: '', id: KR6s0129_T_001-1142c07, ed: T, 'n': 1142c07}
+  - {type: xml-element, offset: 1785, content: '', id: itemT55p1142c0701, name: item, role: open, attrs: {'xml:id': itemT55p1142c0701}}
+  - {type: indent, offset: 1790, content: 　, id: KR6s0129_T_001-bkkind173}
+  - {type: xml-element, offset: 1792, content: '', id: itemT55p1142c0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0701}}
+  - {type: line-break, offset: 1792, content: '', id: KR6s0129_T_001-1142c08, ed: T, 'n': 1142c08}
+  - {type: xml-element, offset: 1792, content: '', id: itemT55p1142c0801, name: item, role: open, attrs: {'xml:id': itemT55p1142c0801}}
+  - {type: punctuation, offset: 1795, content: □, id: KR6s0129_T_001-bkkpn4}
+  - {type: variant, offset: 1795, length: 1, content: □卷, 甲: ''}
+  - {type: indent, offset: 1796, content: 　, id: KR6s0129_T_001-bkkind174}
+  - {type: variant, offset: 1797, length: 1, content: 叡, 甲: 獻}
+  - {type: substitution, offset: 1797, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2361}}
+  - {type: xml-element, offset: 1798, content: '', id: itemT55p1142c0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0801}}
+  - {type: line-break, offset: 1798, content: '', id: KR6s0129_T_001-1142c09, ed: T, 'n': 1142c09}
+  - {type: xml-element, offset: 1798, content: '', id: itemT55p1142c0901, name: item, role: open, attrs: {'xml:id': itemT55p1142c0901}}
+  - {type: indent, offset: 1805, content: 　, id: KR6s0129_T_001-bkkind175}
+  - {type: xml-element, offset: 1807, content: '', id: itemT55p1142c0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c0901}}
+  - {type: line-break, offset: 1807, content: '', id: KR6s0129_T_001-1142c10, ed: T, 'n': 1142c10}
+  - {type: xml-element, offset: 1807, content: '', id: itemT55p1142c1001, name: item, role: open, attrs: {'xml:id': itemT55p1142c1001}}
+  - {type: indent, offset: 1813, content: 　, id: KR6s0129_T_001-bkkind176}
+  - {type: xml-element, offset: 1815, content: '', id: itemT55p1142c1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1001}}
+  - {type: line-break, offset: 1815, content: '', id: KR6s0129_T_001-1142c11, ed: T, 'n': 1142c11}
+  - {type: xml-element, offset: 1815, content: '', id: itemT55p1142c1101, name: item, role: open, attrs: {'xml:id': itemT55p1142c1101}}
+  - {type: indent, offset: 1822, content: 　, id: KR6s0129_T_001-bkkind177}
+  - {type: xml-element, offset: 1824, content: '', id: itemT55p1142c1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1101}}
+  - {type: line-break, offset: 1824, content: '', id: KR6s0129_T_001-1142c12, ed: T, 'n': 1142c12}
+  - {type: xml-element, offset: 1824, content: '', id: itemT55p1142c1201, name: item, role: open, attrs: {'xml:id': itemT55p1142c1201}}
+  - {type: indent, offset: 1831, content: 　, id: KR6s0129_T_001-bkkind178}
+  - {type: xml-element, offset: 1833, content: '', id: itemT55p1142c1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1201}}
+  - {type: line-break, offset: 1833, content: '', id: KR6s0129_T_001-1142c13, ed: T, 'n': 1142c13}
+  - {type: xml-element, offset: 1833, content: '', id: itemT55p1142c1301, name: item, role: open, attrs: {'xml:id': itemT55p1142c1301}}
+  - {type: variant, offset: 1833, length: 1, content: 同, 甲: ''}
+  - {type: xml-element, offset: 1839, content: '', id: KR6s0129_T_001-bkkxmlele46, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1843, length: 1, content: 鈔, 甲: 抄}
+  - {type: xml-element, offset: 1844, content: '', id: KR6s0129_T_001-bkkxmlele47, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 1844, content: '', id: itemT55p1142c1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1301}}
+  - {type: line-break, offset: 1844, content: '', id: KR6s0129_T_001-1142c14, ed: T, 'n': 1142c14}
+  - {type: xml-element, offset: 1844, content: '', id: itemT55p1142c1401, name: item, role: open, attrs: {'xml:id': itemT55p1142c1401}}
+  - {type: variant, offset: 1847, length: 1, content: 疏, 甲: 論疏}
+  - {type: indent, offset: 1853, content: 　, id: KR6s0129_T_001-bkkind179}
+  - {type: variant, offset: 1855, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1856, content: '', id: itemT55p1142c1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1401}}
+  - {type: line-break, offset: 1856, content: '', id: KR6s0129_T_001-1142c15, ed: T, 'n': 1142c15}
+  - {type: xml-element, offset: 1856, content: '', id: itemT55p1142c1501, name: item, role: open, attrs: {'xml:id': itemT55p1142c1501}}
+  - {type: indent, offset: 1862, content: 　, id: KR6s0129_T_001-bkkind180}
+  - {type: variant, offset: 1863, length: 1, content: 庄, 甲: 莊}
+  - {type: substitution, offset: 1863, original: 庄, replacement: 莊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0212}}
+  - {type: xml-element, offset: 1864, content: '', id: itemT55p1142c1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1501}}
+  - {type: line-break, offset: 1864, content: '', id: KR6s0129_T_001-1142c16, ed: T, 'n': 1142c16}
+  - {type: xml-element, offset: 1864, content: '', id: itemT55p1142c1601, name: item, role: open, attrs: {'xml:id': itemT55p1142c1601}}
+  - {type: indent, offset: 1873, content: 　, id: KR6s0129_T_001-bkkind181}
+  - {type: variant, offset: 1878, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1879, content: '', id: itemT55p1142c1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1601}}
+  - {type: line-break, offset: 1879, content: '', id: KR6s0129_T_001-1142c17, ed: T, 'n': 1142c17}
+  - {type: xml-element, offset: 1879, content: '', id: itemT55p1142c1701, name: item, role: open, attrs: {'xml:id': itemT55p1142c1701}}
+  - {type: xml-element, offset: 1885, content: '', id: KR6s0129_T_001-bkkxmlele48, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 1888, content: '', id: KR6s0129_T_001-bkkxmlele49, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1888, content: 　, id: KR6s0129_T_001-bkkind182}
+  - {type: xml-element, offset: 1893, content: '', id: itemT55p1142c1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1701}}
+  - {type: line-break, offset: 1893, content: '', id: KR6s0129_T_001-1142c18, ed: T, 'n': 1142c18}
+  - {type: xml-element, offset: 1893, content: '', id: itemT55p1142c1801, name: item, role: open, attrs: {'xml:id': itemT55p1142c1801}}
+  - {type: xml-element, offset: 1899, content: '', id: KR6s0129_T_001-bkkxmlele50, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1899, length: 2, content: 釋序, 甲: 同}
+  - {type: xml-element, offset: 1901, content: '', id: KR6s0129_T_001-bkkxmlele51, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1901, content: 　, id: KR6s0129_T_001-bkkind183}
+  - {type: xml-element, offset: 1903, content: '', id: itemT55p1142c1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1801}}
+  - {type: line-break, offset: 1903, content: '', id: KR6s0129_T_001-1142c19, ed: T, 'n': 1142c19}
+  - {type: xml-element, offset: 1903, content: '', id: itemT55p1142c1901, name: item, role: open, attrs: {'xml:id': itemT55p1142c1901}}
+  - {type: indent, offset: 1909, content: 　, id: KR6s0129_T_001-bkkind184}
+  - {type: xml-element, offset: 1911, content: '', id: itemT55p1142c1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c1901}}
+  - {type: line-break, offset: 1911, content: '', id: KR6s0129_T_001-1142c20, ed: T, 'n': 1142c20}
+  - {type: xml-element, offset: 1911, content: '', id: itemT55p1142c2001, name: item, role: open, attrs: {'xml:id': itemT55p1142c2001}}
+  - {type: variant, offset: 1915, length: 1, content: 方, 甲: 訪}
+  - {type: substitution, offset: 1916, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0294}}
+  - {type: indent, offset: 1919, content: 　, id: KR6s0129_T_001-bkkind185}
+  - {type: xml-element, offset: 1921, content: '', id: itemT55p1142c2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c2001}}
+  - {type: line-break, offset: 1921, content: '', id: KR6s0129_T_001-1142c21, ed: T, 'n': 1142c21}
+  - {type: xml-element, offset: 1921, content: '', id: itemT55p1142c2101, name: item, role: open, attrs: {'xml:id': itemT55p1142c2101}}
+  - {type: variant, offset: 1921, length: 9, content: 同記二卷〔為四卷〕－【甲】為四卷【大】，〔－〕【甲】為四卷　義賓, 甲: 同義暉一卷行賀}
+  - {type: xml-element, offset: 1925, content: '', id: KR6s0129_T_001-bkkxmlele52, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1925, length: 3, content: 為四卷, 甲: ''}
+  - {type: xml-element, offset: 1928, content: '', id: KR6s0129_T_001-bkkxmlele53, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 1928, content: 　, id: KR6s0129_T_001-bkkind186}
+  - {type: xml-element, offset: 1930, content: '', id: itemT55p1142c2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c2101}}
+  - {type: line-break, offset: 1930, content: '', id: KR6s0129_T_001-1142c22, ed: T, 'n': 1142c22}
+  - {type: xml-element, offset: 1930, content: '', id: itemT55p1142c2201, name: item, role: open, attrs: {'xml:id': itemT55p1142c2201}}
+  - {type: variant, offset: 1930, length: 7, content: 同（論）＋義【甲】義【大】，論義【甲】義論義暉一卷　行賀, 甲: 同記二卷為四卷義賓}
+  - {type: variant, offset: 1931, length: 1, content: 義, 甲: 論義}
+  - {type: indent, offset: 1935, content: 　, id: KR6s0129_T_001-bkkind187}
+  - {type: xml-element, offset: 1937, content: '', id: itemT55p1142c2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1142c2201}}
+  - {type: page-break, offset: 1937, content: '', id: KR6s0129_T_001-1143a, 'n': 1143a, ed: T, source_xml_id: T55.2181.1143a}
+  - {type: line-break, offset: 1937, content: '', id: KR6s0129_T_001-1143a01, ed: T, 'n': 1143a01}
+  - {type: xml-element, offset: 1937, content: '', id: itemT55p1143a0101, name: item, role: open, attrs: {'xml:id': itemT55p1143a0101}}
+  - {type: indent, offset: 1941, content: 　, id: KR6s0129_T_001-bkkind188}
+  - {type: xml-element, offset: 1943, content: '', id: itemT55p1143a0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0101}}
+  - {type: line-break, offset: 1943, content: '', id: KR6s0129_T_001-1143a02, ed: T, 'n': 1143a02}
+  - {type: xml-element, offset: 1943, content: '', id: itemT55p1143a0201, name: item, role: open, attrs: {'xml:id': itemT55p1143a0201}}
+  - {type: indent, offset: 1947, content: 　, id: KR6s0129_T_001-bkkind189}
+  - {type: xml-element, offset: 1948, content: '', id: itemT55p1143a0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0201}}
+  - {type: line-break, offset: 1948, content: '', id: KR6s0129_T_001-1143a03, ed: T, 'n': 1143a03}
+  - {type: xml-element, offset: 1948, content: '', id: itemT55p1143a0301, name: item, role: open, attrs: {'xml:id': itemT55p1143a0301}}
+  - {type: indent, offset: 1952, content: 　, id: KR6s0129_T_001-bkkind190}
+  - {type: xml-element, offset: 1954, content: '', id: itemT55p1143a0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0301}}
+  - {type: line-break, offset: 1954, content: '', id: KR6s0129_T_001-1143a04, ed: T, 'n': 1143a04}
+  - {type: xml-element, offset: 1954, content: '', id: itemT55p1143a0401, name: item, role: open, attrs: {'xml:id': itemT55p1143a0401}}
+  - {type: indent, offset: 1958, content: 　, id: KR6s0129_T_001-bkkind191}
+  - {type: variant, offset: 1958, length: 1, content: 叡, 甲: 獻}
+  - {type: substitution, offset: 1958, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2361}}
+  - {type: xml-element, offset: 1959, content: '', id: itemT55p1143a0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0401}}
+  - {type: line-break, offset: 1959, content: '', id: KR6s0129_T_001-1143a05, ed: T, 'n': 1143a05}
+  - {type: xml-element, offset: 1959, content: '', id: itemT55p1143a0501, name: item, role: open, attrs: {'xml:id': itemT55p1143a0501}}
+  - {type: indent, offset: 1963, content: 　, id: KR6s0129_T_001-bkkind192}
+  - {type: xml-element, offset: 1965, content: '', id: itemT55p1143a0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0501}}
+  - {type: line-break, offset: 1965, content: '', id: KR6s0129_T_001-1143a06, ed: T, 'n': 1143a06}
+  - {type: xml-element, offset: 1965, content: '', id: itemT55p1143a0601, name: item, role: open, attrs: {'xml:id': itemT55p1143a0601}}
+  - {type: indent, offset: 1969, content: 　, id: KR6s0129_T_001-bkkind193}
+  - {type: xml-element, offset: 1970, content: '', id: itemT55p1143a0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0601}}
+  - {type: line-break, offset: 1970, content: '', id: KR6s0129_T_001-1143a07, ed: T, 'n': 1143a07}
+  - {type: xml-element, offset: 1970, content: '', id: itemT55p1143a0701, name: item, role: open, attrs: {'xml:id': itemT55p1143a0701}}
+  - {type: variant, offset: 1970, length: 1, content: 注, 甲: 同記二卷注}
+  - {type: indent, offset: 1975, content: 　, id: KR6s0129_T_001-bkkind194}
+  - {type: variant, offset: 1979, length: 1, content: 均, 甲: 筠}
+  - {type: variant, offset: 1980, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 1981, content: '', id: itemT55p1143a0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0701}}
+  - {type: line-break, offset: 1981, content: '', id: KR6s0129_T_001-1143a08, ed: T, 'n': 1143a08}
+  - {type: xml-element, offset: 1981, content: '', id: itemT55p1143a0801, name: item, role: open, attrs: {'xml:id': itemT55p1143a0801}}
+  - {type: indent, offset: 1988, content: 　, id: KR6s0129_T_001-bkkind195}
+  - {type: xml-element, offset: 1990, content: '', id: itemT55p1143a0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0801}}
+  - {type: line-break, offset: 1990, content: '', id: KR6s0129_T_001-1143a09, ed: T, 'n': 1143a09}
+  - {type: xml-element, offset: 1990, content: '', id: itemT55p1143a0901, name: item, role: open, attrs: {'xml:id': itemT55p1143a0901}}
+  - {type: xml-element, offset: 1994, content: '', id: itemT55p1143a0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a0901}}
+  - {type: line-break, offset: 1994, content: '', id: KR6s0129_T_001-1143a10, ed: T, 'n': 1143a10}
+  - {type: xml-element, offset: 1994, content: '', id: itemT55p1143a1001, name: item, role: open, attrs: {'xml:id': itemT55p1143a1001}}
+  - {type: xml-element, offset: 1998, content: '', id: itemT55p1143a1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1001}}
+  - {type: line-break, offset: 1998, content: '', id: KR6s0129_T_001-1143a11, ed: T, 'n': 1143a11}
+  - {type: xml-element, offset: 1998, content: '', id: itemT55p1143a1101, name: item, role: open, attrs: {'xml:id': itemT55p1143a1101}}
+  - {type: indent, offset: 2005, content: 　, id: KR6s0129_T_001-bkkind196}
+  - {type: xml-element, offset: 2007, content: '', id: itemT55p1143a1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1101}}
+  - {type: line-break, offset: 2007, content: '', id: KR6s0129_T_001-1143a12, ed: T, 'n': 1143a12}
+  - {type: xml-element, offset: 2007, content: '', id: itemT55p1143a1201, name: item, role: open, attrs: {'xml:id': itemT55p1143a1201}}
+  - {type: variant, offset: 2009, length: 1, content: 節, 甲: 解}
+  - {type: xml-element, offset: 2012, content: '', id: itemT55p1143a1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1201}}
+  - {type: line-break, offset: 2012, content: '', id: KR6s0129_T_001-1143a13, ed: T, 'n': 1143a13}
+  - {type: xml-element, offset: 2012, content: '', id: itemT55p1143a1301, name: item, role: open, attrs: {'xml:id': itemT55p1143a1301}}
+  - {type: indent, offset: 2016, content: 　, id: KR6s0129_T_001-bkkind197}
+  - {type: xml-element, offset: 2018, content: '', id: itemT55p1143a1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1301}}
+  - {type: line-break, offset: 2018, content: '', id: KR6s0129_T_001-1143a14, ed: T, 'n': 1143a14}
+  - {type: xml-element, offset: 2018, content: '', id: itemT55p1143a1401, name: item, role: open, attrs: {'xml:id': itemT55p1143a1401}}
+  - {type: xml-element, offset: 2023, content: '', id: KR6s0129_T_001-bkkxmlele54, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2023, length: 2, content: 二卷, 甲: ''}
+  - {type: xml-element, offset: 2025, content: '', id: KR6s0129_T_001-bkkxmlele55, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2025, content: 　, id: KR6s0129_T_001-bkkind198}
+  - {type: xml-element, offset: 2027, content: '', id: itemT55p1143a1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1401}}
+  - {type: line-break, offset: 2027, content: '', id: KR6s0129_T_001-1143a15, ed: T, 'n': 1143a15}
+  - {type: xml-element, offset: 2027, content: '', id: itemT55p1143a1501, name: item, role: open, attrs: {'xml:id': itemT55p1143a1501}}
+  - {type: indent, offset: 2032, content: 　, id: KR6s0129_T_001-bkkind199}
+  - {type: xml-element, offset: 2034, content: '', id: itemT55p1143a1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1501}}
+  - {type: line-break, offset: 2034, content: '', id: KR6s0129_T_001-1143a16, ed: T, 'n': 1143a16}
+  - {type: xml-element, offset: 2034, content: '', id: itemT55p1143a1601, name: item, role: open, attrs: {'xml:id': itemT55p1143a1601}}
+  - {type: xml-element, offset: 2039, content: '', id: KR6s0129_T_001-bkkxmlele56, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2039, length: 4, content: 二十二紙, 甲: ''}
+  - {type: xml-element, offset: 2043, content: '', id: KR6s0129_T_001-bkkxmlele57, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2043, content: 　, id: KR6s0129_T_001-bkkind200}
+  - {type: substitution, offset: 2044, original: 壹, replacement: 一, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3874}}
+  - {type: variant, offset: 2045, length: 1, content: 集, 甲: ''}
+  - {type: xml-element, offset: 2046, content: '', id: itemT55p1143a1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1601}}
+  - {type: line-break, offset: 2046, content: '', id: KR6s0129_T_001-1143a17, ed: T, 'n': 1143a17}
+  - {type: xml-element, offset: 2046, content: '', id: itemT55p1143a1701, name: item, role: open, attrs: {'xml:id': itemT55p1143a1701}}
+  - {type: variant, offset: 2046, length: 1, content: 同, 甲: ''}
+  - {type: xml-element, offset: 2053, content: '', id: KR6s0129_T_001-bkkxmlele58, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2053, length: 4, content: 訖燈第六, 甲: ''}
+  - {type: xml-element, offset: 2057, content: '', id: KR6s0129_T_001-bkkxmlele59, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2057, content: 　, id: KR6s0129_T_001-bkkind201}
+  - {type: xml-element, offset: 2059, content: '', id: itemT55p1143a1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1701}}
+  - {type: line-break, offset: 2059, content: '', id: KR6s0129_T_001-1143a18, ed: T, 'n': 1143a18}
+  - {type: xml-element, offset: 2059, content: '', id: itemT55p1143a1801, name: item, role: open, attrs: {'xml:id': itemT55p1143a1801}}
+  - {type: xml-element, offset: 2065, content: '', id: KR6s0129_T_001-bkkxmlele60, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 2069, content: '', id: KR6s0129_T_001-bkkxmlele61, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2069, content: 　, id: KR6s0129_T_001-bkkind202}
+  - {type: xml-element, offset: 2071, content: '', id: itemT55p1143a1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1801}}
+  - {type: line-break, offset: 2071, content: '', id: KR6s0129_T_001-1143a19, ed: T, 'n': 1143a19}
+  - {type: xml-element, offset: 2071, content: '', id: itemT55p1143a1901, name: item, role: open, attrs: {'xml:id': itemT55p1143a1901}}
+  - {type: indent, offset: 2075, content: 　, id: KR6s0129_T_001-bkkind203}
+  - {type: xml-element, offset: 2077, content: '', id: itemT55p1143a1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a1901}}
+  - {type: line-break, offset: 2077, content: '', id: KR6s0129_T_001-1143a20, ed: T, 'n': 1143a20}
+  - {type: xml-element, offset: 2077, content: '', id: itemT55p1143a2001, name: item, role: open, attrs: {'xml:id': itemT55p1143a2001}}
+  - {type: indent, offset: 2083, content: 　, id: KR6s0129_T_001-bkkind204}
+  - {type: xml-element, offset: 2085, content: '', id: itemT55p1143a2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2001}}
+  - {type: line-break, offset: 2085, content: '', id: KR6s0129_T_001-1143a21, ed: T, 'n': 1143a21}
+  - {type: xml-element, offset: 2085, content: '', id: itemT55p1143a2101, name: item, role: open, attrs: {'xml:id': itemT55p1143a2101}}
+  - {type: indent, offset: 2089, content: 　, id: KR6s0129_T_001-bkkind205}
+  - {type: substitution, offset: 2090, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2361}}
+  - {type: xml-element, offset: 2091, content: '', id: itemT55p1143a2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2101}}
+  - {type: line-break, offset: 2091, content: '', id: KR6s0129_T_001-1143a22, ed: T, 'n': 1143a22}
+  - {type: xml-element, offset: 2091, content: '', id: itemT55p1143a2201, name: item, role: open, attrs: {'xml:id': itemT55p1143a2201}}
+  - {type: indent, offset: 2097, content: 　, id: KR6s0129_T_001-bkkind206}
+  - {type: xml-element, offset: 2099, content: '', id: itemT55p1143a2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2201}}
+  - {type: line-break, offset: 2099, content: '', id: KR6s0129_T_001-1143a23, ed: T, 'n': 1143a23}
+  - {type: xml-element, offset: 2099, content: '', id: itemT55p1143a2301, name: item, role: open, attrs: {'xml:id': itemT55p1143a2301}}
+  - {type: xml-element, offset: 2106, content: '', id: KR6s0129_T_001-bkkxmlele62, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2109, length: 1, content: 云, 甲: ''}
+  - {type: xml-element, offset: 2128, content: '', id: KR6s0129_T_001-bkkxmlele63, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 2128, content: '', id: itemT55p1143a2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2301}}
+  - {type: line-break, offset: 2128, content: '', id: KR6s0129_T_001-1143a24, ed: T, 'n': 1143a24}
+  - {type: xml-element, offset: 2128, content: '', id: itemT55p1143a2401, name: item, role: open, attrs: {'xml:id': itemT55p1143a2401}}
+  - {type: indent, offset: 2136, content: 　, id: KR6s0129_T_001-bkkind207}
+  - {type: xml-element, offset: 2139, content: '', id: itemT55p1143a2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2401}}
+  - {type: line-break, offset: 2139, content: '', id: KR6s0129_T_001-1143a25, ed: T, 'n': 1143a25}
+  - {type: xml-element, offset: 2139, content: '', id: itemT55p1143a2501, name: item, role: open, attrs: {'xml:id': itemT55p1143a2501}}
+  - {type: indent, offset: 2143, content: 　, id: KR6s0129_T_001-bkkind208}
+  - {type: xml-element, offset: 2145, content: '', id: itemT55p1143a2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2501}}
+  - {type: line-break, offset: 2145, content: '', id: KR6s0129_T_001-1143a26, ed: T, 'n': 1143a26}
+  - {type: xml-element, offset: 2145, content: '', id: itemT55p1143a2601, name: item, role: open, attrs: {'xml:id': itemT55p1143a2601}}
+  - {type: indent, offset: 2149, content: 　, id: KR6s0129_T_001-bkkind209}
+  - {type: xml-element, offset: 2151, content: '', id: itemT55p1143a2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2601}}
+  - {type: line-break, offset: 2151, content: '', id: KR6s0129_T_001-1143a27, ed: T, 'n': 1143a27}
+  - {type: xml-element, offset: 2151, content: '', id: itemT55p1143a2701, name: item, role: open, attrs: {'xml:id': itemT55p1143a2701}}
+  - {type: indent, offset: 2155, content: 　, id: KR6s0129_T_001-bkkind210}
+  - {type: xml-element, offset: 2157, content: '', id: itemT55p1143a2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2701}}
+  - {type: line-break, offset: 2157, content: '', id: KR6s0129_T_001-1143a28, ed: T, 'n': 1143a28}
+  - {type: xml-element, offset: 2157, content: '', id: itemT55p1143a2801, name: item, role: open, attrs: {'xml:id': itemT55p1143a2801}}
+  - {type: variant, offset: 2157, length: 1, content: 同, 甲: 同義抄一卷同上同}
+  - {type: indent, offset: 2162, content: 　, id: KR6s0129_T_001-bkkind211}
+  - {type: xml-element, offset: 2164, content: '', id: itemT55p1143a2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2801}}
+  - {type: line-break, offset: 2164, content: '', id: KR6s0129_T_001-1143a29, ed: T, 'n': 1143a29}
+  - {type: xml-element, offset: 2164, content: '', id: itemT55p1143a2901, name: item, role: open, attrs: {'xml:id': itemT55p1143a2901}}
+  - {type: indent, offset: 2168, content: 　, id: KR6s0129_T_001-bkkind212}
+  - {type: xml-element, offset: 2170, content: '', id: itemT55p1143a2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143a2901}}
+  - {type: page-break, offset: 2170, content: '', id: KR6s0129_T_001-1143b, 'n': 1143b, ed: T, source_xml_id: T55.2181.1143b}
+  - {type: line-break, offset: 2170, content: '', id: KR6s0129_T_001-1143b01, ed: T, 'n': 1143b01}
+  - {type: xml-element, offset: 2170, content: '', id: itemT55p1143b0101, name: item, role: open, attrs: {'xml:id': itemT55p1143b0101}}
+  - {type: variant, offset: 2170, length: 1, content: 同, 甲: 同疏}
+  - {type: indent, offset: 2175, content: 　, id: KR6s0129_T_001-bkkind213}
+  - {type: variant, offset: 2175, length: 2, content: 騰庄, 甲: 勝莊}
+  - {type: substitution, offset: 2176, original: 庄, replacement: 莊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0212}}
+  - {type: xml-element, offset: 2177, content: '', id: itemT55p1143b0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0101}}
+  - {type: line-break, offset: 2177, content: '', id: KR6s0129_T_001-1143b02, ed: T, 'n': 1143b02}
+  - {type: xml-element, offset: 2177, content: '', id: itemT55p1143b0201, name: item, role: open, attrs: {'xml:id': itemT55p1143b0201}}
+  - {type: indent, offset: 2181, content: 　, id: KR6s0129_T_001-bkkind214}
+  - {type: xml-element, offset: 2183, content: '', id: itemT55p1143b0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0201}}
+  - {type: line-break, offset: 2183, content: '', id: KR6s0129_T_001-1143b03, ed: T, 'n': 1143b03}
+  - {type: xml-element, offset: 2183, content: '', id: itemT55p1143b0301, name: item, role: open, attrs: {'xml:id': itemT55p1143b0301}}
+  - {type: indent, offset: 2187, content: 　, id: KR6s0129_T_001-bkkind215}
+  - {type: xml-element, offset: 2189, content: '', id: itemT55p1143b0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0301}}
+  - {type: line-break, offset: 2189, content: '', id: KR6s0129_T_001-1143b04, ed: T, 'n': 1143b04}
+  - {type: xml-element, offset: 2189, content: '', id: itemT55p1143b0401, name: item, role: open, attrs: {'xml:id': itemT55p1143b0401}}
+  - {type: indent, offset: 2193, content: 　, id: KR6s0129_T_001-bkkind216}
+  - {type: xml-element, offset: 2195, content: '', id: itemT55p1143b0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0401}}
+  - {type: line-break, offset: 2195, content: '', id: KR6s0129_T_001-1143b05, ed: T, 'n': 1143b05}
+  - {type: xml-element, offset: 2195, content: '', id: itemT55p1143b0501, name: item, role: open, attrs: {'xml:id': itemT55p1143b0501}}
+  - {type: indent, offset: 2199, content: 　, id: KR6s0129_T_001-bkkind217}
+  - {type: xml-element, offset: 2201, content: '', id: itemT55p1143b0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0501}}
+  - {type: line-break, offset: 2201, content: '', id: KR6s0129_T_001-1143b06, ed: T, 'n': 1143b06}
+  - {type: xml-element, offset: 2201, content: '', id: itemT55p1143b0601, name: item, role: open, attrs: {'xml:id': itemT55p1143b0601}}
+  - {type: indent, offset: 2205, content: 　, id: KR6s0129_T_001-bkkind218}
+  - {type: xml-element, offset: 2207, content: '', id: itemT55p1143b0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0601}}
+  - {type: line-break, offset: 2207, content: '', id: KR6s0129_T_001-1143b07, ed: T, 'n': 1143b07}
+  - {type: xml-element, offset: 2207, content: '', id: itemT55p1143b0701, name: item, role: open, attrs: {'xml:id': itemT55p1143b0701}}
+  - {type: indent, offset: 2212, content: 　, id: KR6s0129_T_001-bkkind219}
+  - {type: xml-element, offset: 2214, content: '', id: itemT55p1143b0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0701}}
+  - {type: line-break, offset: 2214, content: '', id: KR6s0129_T_001-1143b08, ed: T, 'n': 1143b08}
+  - {type: xml-element, offset: 2214, content: '', id: itemT55p1143b0801, name: item, role: open, attrs: {'xml:id': itemT55p1143b0801}}
+  - {type: substitution, offset: 2215, original: 註, replacement: 注, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0597}}
+  - {type: indent, offset: 2218, content: 　, id: KR6s0129_T_001-bkkind220}
+  - {type: variant, offset: 2221, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2222, content: '', id: itemT55p1143b0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0801}}
+  - {type: line-break, offset: 2222, content: '', id: KR6s0129_T_001-1143b09, ed: T, 'n': 1143b09}
+  - {type: xml-element, offset: 2222, content: '', id: itemT55p1143b0901, name: item, role: open, attrs: {'xml:id': itemT55p1143b0901}}
+  - {type: variant, offset: 2222, length: 1, content: 同, 甲: 導}
+  - {type: variant, offset: 2225, length: 1, content: 二, 甲: 一}
+  - {type: indent, offset: 2227, content: 　, id: KR6s0129_T_001-bkkind221}
+  - {type: xml-element, offset: 2229, content: '', id: itemT55p1143b0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b0901}}
+  - {type: line-break, offset: 2229, content: '', id: KR6s0129_T_001-1143b10, ed: T, 'n': 1143b10}
+  - {type: xml-element, offset: 2229, content: '', id: itemT55p1143b1001, name: item, role: open, attrs: {'xml:id': itemT55p1143b1001}}
+  - {type: indent, offset: 2234, content: 　, id: KR6s0129_T_001-bkkind222}
+  - {type: xml-element, offset: 2236, content: '', id: itemT55p1143b1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1001}}
+  - {type: line-break, offset: 2236, content: '', id: KR6s0129_T_001-1143b11, ed: T, 'n': 1143b11}
+  - {type: xml-element, offset: 2236, content: '', id: itemT55p1143b1101, name: item, role: open, attrs: {'xml:id': itemT55p1143b1101}}
+  - {type: variant, offset: 2236, length: 1, content: 同, 甲: ''}
+  - {type: indent, offset: 2244, content: 　, id: KR6s0129_T_001-bkkind223}
+  - {type: xml-element, offset: 2246, content: '', id: itemT55p1143b1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1101}}
+  - {type: line-break, offset: 2246, content: '', id: KR6s0129_T_001-1143b12, ed: T, 'n': 1143b12}
+  - {type: xml-element, offset: 2246, content: '', id: itemT55p1143b1201, name: item, role: open, attrs: {'xml:id': itemT55p1143b1201}}
+  - {type: indent, offset: 2252, content: 　, id: KR6s0129_T_001-bkkind224}
+  - {type: xml-element, offset: 2254, content: '', id: itemT55p1143b1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1201}}
+  - {type: line-break, offset: 2254, content: '', id: KR6s0129_T_001-1143b13, ed: T, 'n': 1143b13}
+  - {type: xml-element, offset: 2254, content: '', id: itemT55p1143b1301, name: item, role: open, attrs: {'xml:id': itemT55p1143b1301}}
+  - {type: xml-element, offset: 2263, content: '', id: KR6s0129_T_001-bkkxmlele64, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 2265, content: '', id: KR6s0129_T_001-bkkxmlele65, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2265, content: 　, id: KR6s0129_T_001-bkkind225}
+  - {type: variant, offset: 2268, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2269, content: '', id: itemT55p1143b1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1301}}
+  - {type: line-break, offset: 2269, content: '', id: KR6s0129_T_001-1143b14, ed: T, 'n': 1143b14}
+  - {type: xml-element, offset: 2269, content: '', id: itemT55p1143b1401, name: item, role: open, attrs: {'xml:id': itemT55p1143b1401}}
+  - {type: indent, offset: 2274, content: 　, id: KR6s0129_T_001-bkkind226}
+  - {type: variant, offset: 2274, length: 1, content: 精, 甲: 靖}
+  - {type: xml-element, offset: 2276, content: '', id: itemT55p1143b1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1401}}
+  - {type: line-break, offset: 2276, content: '', id: KR6s0129_T_001-1143b15, ed: T, 'n': 1143b15}
+  - {type: xml-element, offset: 2276, content: '', id: itemT55p1143b1501, name: item, role: open, attrs: {'xml:id': itemT55p1143b1501}}
+  - {type: indent, offset: 2281, content: 　, id: KR6s0129_T_001-bkkind227}
+  - {type: variant, offset: 2281, length: 1, content: 壁, 甲: 肇}
+  - {type: xml-element, offset: 2284, content: '', id: itemT55p1143b1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1501}}
+  - {type: line-break, offset: 2284, content: '', id: KR6s0129_T_001-1143b16, ed: T, 'n': 1143b16}
+  - {type: xml-element, offset: 2284, content: '', id: itemT55p1143b1601, name: item, role: open, attrs: {'xml:id': itemT55p1143b1601}}
+  - {type: indent, offset: 2289, content: 　, id: KR6s0129_T_001-bkkind228}
+  - {type: xml-element, offset: 2295, content: '', id: itemT55p1143b1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1601}}
+  - {type: line-break, offset: 2295, content: '', id: KR6s0129_T_001-1143b17, ed: T, 'n': 1143b17}
+  - {type: xml-element, offset: 2295, content: '', id: itemT55p1143b1701, name: item, role: open, attrs: {'xml:id': itemT55p1143b1701}}
+  - {type: indent, offset: 2300, content: 　, id: KR6s0129_T_001-bkkind229}
+  - {type: xml-element, offset: 2302, content: '', id: itemT55p1143b1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1701}}
+  - {type: line-break, offset: 2302, content: '', id: KR6s0129_T_001-1143b18, ed: T, 'n': 1143b18}
+  - {type: xml-element, offset: 2302, content: '', id: itemT55p1143b1801, name: item, role: open, attrs: {'xml:id': itemT55p1143b1801}}
+  - {type: indent, offset: 2307, content: 　, id: KR6s0129_T_001-bkkind230}
+  - {type: xml-element, offset: 2309, content: '', id: itemT55p1143b1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1801}}
+  - {type: line-break, offset: 2309, content: '', id: KR6s0129_T_001-1143b19, ed: T, 'n': 1143b19}
+  - {type: xml-element, offset: 2309, content: '', id: itemT55p1143b1901, name: item, role: open, attrs: {'xml:id': itemT55p1143b1901}}
+  - {type: indent, offset: 2314, content: 　, id: KR6s0129_T_001-bkkind231}
+  - {type: xml-element, offset: 2316, content: '', id: itemT55p1143b1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b1901}}
+  - {type: line-break, offset: 2316, content: '', id: KR6s0129_T_001-1143b20, ed: T, 'n': 1143b20}
+  - {type: xml-element, offset: 2316, content: '', id: itemT55p1143b2001, name: item, role: open, attrs: {'xml:id': itemT55p1143b2001}}
+  - {type: indent, offset: 2321, content: 　, id: KR6s0129_T_001-bkkind232}
+  - {type: xml-element, offset: 2323, content: '', id: itemT55p1143b2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2001}}
+  - {type: line-break, offset: 2323, content: '', id: KR6s0129_T_001-1143b21, ed: T, 'n': 1143b21}
+  - {type: xml-element, offset: 2323, content: '', id: itemT55p1143b2101, name: item, role: open, attrs: {'xml:id': itemT55p1143b2101}}
+  - {type: indent, offset: 2329, content: 　, id: KR6s0129_T_001-bkkind233}
+  - {type: xml-element, offset: 2331, content: '', id: itemT55p1143b2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2101}}
+  - {type: line-break, offset: 2331, content: '', id: KR6s0129_T_001-1143b22, ed: T, 'n': 1143b22}
+  - {type: xml-element, offset: 2331, content: '', id: itemT55p1143b2201, name: item, role: open, attrs: {'xml:id': itemT55p1143b2201}}
+  - {type: indent, offset: 2336, content: 　, id: KR6s0129_T_001-bkkind234}
+  - {type: xml-element, offset: 2338, content: '', id: itemT55p1143b2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2201}}
+  - {type: line-break, offset: 2338, content: '', id: KR6s0129_T_001-1143b23, ed: T, 'n': 1143b23}
+  - {type: xml-element, offset: 2338, content: '', id: itemT55p1143b2301, name: item, role: open, attrs: {'xml:id': itemT55p1143b2301}}
+  - {type: indent, offset: 2342, content: 　, id: KR6s0129_T_001-bkkind235}
+  - {type: xml-element, offset: 2344, content: '', id: itemT55p1143b2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2301}}
+  - {type: line-break, offset: 2344, content: '', id: KR6s0129_T_001-1143b24, ed: T, 'n': 1143b24}
+  - {type: xml-element, offset: 2344, content: '', id: itemT55p1143b2401, name: item, role: open, attrs: {'xml:id': itemT55p1143b2401}}
+  - {type: indent, offset: 2349, content: 　, id: KR6s0129_T_001-bkkind236}
+  - {type: xml-element, offset: 2351, content: '', id: itemT55p1143b2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2401}}
+  - {type: line-break, offset: 2351, content: '', id: KR6s0129_T_001-1143b25, ed: T, 'n': 1143b25}
+  - {type: xml-element, offset: 2351, content: '', id: itemT55p1143b2501, name: item, role: open, attrs: {'xml:id': itemT55p1143b2501}}
+  - {type: indent, offset: 2357, content: 　, id: KR6s0129_T_001-bkkind237}
+  - {type: xml-element, offset: 2359, content: '', id: itemT55p1143b2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2501}}
+  - {type: line-break, offset: 2359, content: '', id: KR6s0129_T_001-1143b26, ed: T, 'n': 1143b26}
+  - {type: xml-element, offset: 2359, content: '', id: itemT55p1143b2601, name: item, role: open, attrs: {'xml:id': itemT55p1143b2601}}
+  - {type: variant, offset: 2361, length: 1, content: 疏, 甲: 義疏}
+  - {type: indent, offset: 2364, content: 　, id: KR6s0129_T_001-bkkind238}
+  - {type: xml-element, offset: 2367, content: '', id: itemT55p1143b2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2601}}
+  - {type: line-break, offset: 2367, content: '', id: KR6s0129_T_001-1143b27, ed: T, 'n': 1143b27}
+  - {type: xml-element, offset: 2367, content: '', id: itemT55p1143b2701, name: item, role: open, attrs: {'xml:id': itemT55p1143b2701}}
+  - {type: indent, offset: 2372, content: 　, id: KR6s0129_T_001-bkkind239}
+  - {type: punctuation, offset: 2373, content: 󱮨, id: KR6s0129_T_001-bkkpn5}
+  - {type: variant, offset: 2373, length: 0, content: 󱮨, 甲: 幹}
+  - {type: variant, offset: 2374, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2375, content: '', id: itemT55p1143b2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2701}}
+  - {type: line-break, offset: 2375, content: '', id: KR6s0129_T_001-1143b28, ed: T, 'n': 1143b28}
+  - {type: xml-element, offset: 2375, content: '', id: itemT55p1143b2801, name: item, role: open, attrs: {'xml:id': itemT55p1143b2801}}
+  - {type: xml-element, offset: 2381, content: '', id: KR6s0129_T_001-bkkxmlele66, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2381, length: 9, content: 文中云如要釋及義決, 甲: ''}
+  - {type: xml-element, offset: 2390, content: '', id: KR6s0129_T_001-bkkxmlele67, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2390, content: 　, id: KR6s0129_T_001-bkkind240}
+  - {type: xml-element, offset: 2392, content: '', id: itemT55p1143b2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143b2801}}
+  - {type: page-break, offset: 2392, content: '', id: KR6s0129_T_001-1143c, 'n': 1143c, ed: T, source_xml_id: T55.2181.1143c}
+  - {type: line-break, offset: 2392, content: '', id: KR6s0129_T_001-1143c01, ed: T, 'n': 1143c01}
+  - {type: xml-element, offset: 2392, content: '', id: itemT55p1143c0101, name: item, role: open, attrs: {'xml:id': itemT55p1143c0101}}
+  - {type: indent, offset: 2398, content: 　, id: KR6s0129_T_001-bkkind241}
+  - {type: xml-element, offset: 2400, content: '', id: itemT55p1143c0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0101}}
+  - {type: line-break, offset: 2400, content: '', id: KR6s0129_T_001-1143c02, ed: T, 'n': 1143c02}
+  - {type: xml-element, offset: 2400, content: '', id: itemT55p1143c0201, name: item, role: open, attrs: {'xml:id': itemT55p1143c0201}}
+  - {type: xml-element, offset: 2406, content: '', id: KR6s0129_T_001-bkkxmlele68, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2406, length: 2, content: 有序, 甲: ''}
+  - {type: xml-element, offset: 2408, content: '', id: KR6s0129_T_001-bkkxmlele69, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2408, content: 　, id: KR6s0129_T_001-bkkind242}
+  - {type: xml-element, offset: 2410, content: '', id: itemT55p1143c0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0201}}
+  - {type: line-break, offset: 2410, content: '', id: KR6s0129_T_001-1143c03, ed: T, 'n': 1143c03}
+  - {type: xml-element, offset: 2410, content: '', id: itemT55p1143c0301, name: item, role: open, attrs: {'xml:id': itemT55p1143c0301}}
+  - {type: variant, offset: 2415, length: 1, content: 卷, 甲: 卷作者不知}
+  - {type: xml-element, offset: 2416, content: '', id: itemT55p1143c0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0301}}
+  - {type: line-break, offset: 2416, content: '', id: KR6s0129_T_001-1143c04, ed: T, 'n': 1143c04}
+  - {type: xml-element, offset: 2416, content: '', id: itemT55p1143c0401, name: item, role: open, attrs: {'xml:id': itemT55p1143c0401}}
+  - {type: indent, offset: 2422, content: 　, id: KR6s0129_T_001-bkkind243}
+  - {type: variant, offset: 2424, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2425, content: '', id: itemT55p1143c0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0401}}
+  - {type: line-break, offset: 2425, content: '', id: KR6s0129_T_001-1143c05, ed: T, 'n': 1143c05}
+  - {type: xml-element, offset: 2425, content: '', id: itemT55p1143c0501, name: item, role: open, attrs: {'xml:id': itemT55p1143c0501}}
+  - {type: indent, offset: 2431, content: 　, id: KR6s0129_T_001-bkkind244}
+  - {type: xml-element, offset: 2433, content: '', id: itemT55p1143c0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0501}}
+  - {type: line-break, offset: 2433, content: '', id: KR6s0129_T_001-1143c06, ed: T, 'n': 1143c06}
+  - {type: xml-element, offset: 2433, content: '', id: itemT55p1143c0601, name: item, role: open, attrs: {'xml:id': itemT55p1143c0601}}
+  - {type: variant, offset: 2436, length: 1, content: 抄, 甲: 鈔}
+  - {type: xml-element, offset: 2439, content: '', id: KR6s0129_T_001-bkkxmlele70, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2439, length: 4, content: 釋慈恩疏, 甲: ''}
+  - {type: xml-element, offset: 2443, content: '', id: KR6s0129_T_001-bkkxmlele71, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2443, content: 　, id: KR6s0129_T_001-bkkind245}
+  - {type: substitution, offset: 2447, original: 隣, replacement: 鄰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0357}}
+  - {type: xml-element, offset: 2448, content: '', id: itemT55p1143c0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0601}}
+  - {type: line-break, offset: 2448, content: '', id: KR6s0129_T_001-1143c07, ed: T, 'n': 1143c07}
+  - {type: xml-element, offset: 2448, content: '', id: itemT55p1143c0701, name: item, role: open, attrs: {'xml:id': itemT55p1143c0701}}
+  - {type: indent, offset: 2454, content: 　, id: KR6s0129_T_001-bkkind246}
+  - {type: variant, offset: 2455, length: 1, content: 索, 甲: 素}
+  - {type: xml-element, offset: 2456, content: '', id: itemT55p1143c0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0701}}
+  - {type: line-break, offset: 2456, content: '', id: KR6s0129_T_001-1143c08, ed: T, 'n': 1143c08}
+  - {type: xml-element, offset: 2456, content: '', id: itemT55p1143c0801, name: item, role: open, attrs: {'xml:id': itemT55p1143c0801}}
+  - {type: indent, offset: 2462, content: 　, id: KR6s0129_T_001-bkkind247}
+  - {type: xml-element, offset: 2464, content: '', id: itemT55p1143c0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0801}}
+  - {type: line-break, offset: 2464, content: '', id: KR6s0129_T_001-1143c09, ed: T, 'n': 1143c09}
+  - {type: xml-element, offset: 2464, content: '', id: itemT55p1143c0901, name: item, role: open, attrs: {'xml:id': itemT55p1143c0901}}
+  - {type: xml-element, offset: 2470, content: '', id: itemT55p1143c0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c0901}}
+  - {type: line-break, offset: 2470, content: '', id: KR6s0129_T_001-1143c10, ed: T, 'n': 1143c10}
+  - {type: xml-element, offset: 2470, content: '', id: itemT55p1143c1001, name: item, role: open, attrs: {'xml:id': itemT55p1143c1001}}
+  - {type: xml-element, offset: 2476, content: '', id: itemT55p1143c1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1001}}
+  - {type: line-break, offset: 2476, content: '', id: KR6s0129_T_001-1143c11, ed: T, 'n': 1143c11}
+  - {type: xml-element, offset: 2476, content: '', id: itemT55p1143c1101, name: item, role: open, attrs: {'xml:id': itemT55p1143c1101}}
+  - {type: indent, offset: 2482, content: 　, id: KR6s0129_T_001-bkkind248}
+  - {type: variant, offset: 2482, length: 1, content: 𧦪, 甲: 誓}
+  - {type: xml-element, offset: 2484, content: '', id: itemT55p1143c1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1101}}
+  - {type: line-break, offset: 2484, content: '', id: KR6s0129_T_001-1143c12, ed: T, 'n': 1143c12}
+  - {type: xml-element, offset: 2484, content: '', id: itemT55p1143c1201, name: item, role: open, attrs: {'xml:id': itemT55p1143c1201}}
+  - {type: xml-element, offset: 2491, content: '', id: KR6s0129_T_001-bkkxmlele72, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2491, length: 4, content: 或直云抄, 甲: ''}
+  - {type: xml-element, offset: 2495, content: '', id: KR6s0129_T_001-bkkxmlele73, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2495, content: 　, id: KR6s0129_T_001-bkkind249}
+  - {type: xml-element, offset: 2497, content: '', id: itemT55p1143c1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1201}}
+  - {type: line-break, offset: 2497, content: '', id: KR6s0129_T_001-1143c13, ed: T, 'n': 1143c13}
+  - {type: xml-element, offset: 2497, content: '', id: itemT55p1143c1301, name: item, role: open, attrs: {'xml:id': itemT55p1143c1301}}
+  - {type: xml-element, offset: 2503, content: '', id: KR6s0129_T_001-bkkxmlele74, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2509, length: 7, content: 亦云記衡云前記, 甲: ''}
+  - {type: xml-element, offset: 2516, content: '', id: KR6s0129_T_001-bkkxmlele75, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2516, content: 　, id: KR6s0129_T_001-bkkind250}
+  - {type: xml-element, offset: 2518, content: '', id: itemT55p1143c1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1301}}
+  - {type: line-break, offset: 2518, content: '', id: KR6s0129_T_001-1143c14, ed: T, 'n': 1143c14}
+  - {type: xml-element, offset: 2518, content: '', id: itemT55p1143c1401, name: item, role: open, attrs: {'xml:id': itemT55p1143c1401}}
+  - {type: variant, offset: 2523, length: 1, content: 卷, 甲: 卷亦云記衡云前記}
+  - {type: indent, offset: 2524, content: 　, id: KR6s0129_T_001-bkkind251}
+  - {type: xml-element, offset: 2526, content: '', id: itemT55p1143c1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1401}}
+  - {type: line-break, offset: 2526, content: '', id: KR6s0129_T_001-1143c15, ed: T, 'n': 1143c15}
+  - {type: xml-element, offset: 2526, content: '', id: itemT55p1143c1501, name: item, role: open, attrs: {'xml:id': itemT55p1143c1501}}
+  - {type: indent, offset: 2532, content: 　, id: KR6s0129_T_001-bkkind252}
+  - {type: xml-element, offset: 2534, content: '', id: itemT55p1143c1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1501}}
+  - {type: line-break, offset: 2534, content: '', id: KR6s0129_T_001-1143c16, ed: T, 'n': 1143c16}
+  - {type: xml-element, offset: 2534, content: '', id: itemT55p1143c1601, name: item, role: open, attrs: {'xml:id': itemT55p1143c1601}}
+  - {type: xml-element, offset: 2540, content: '', id: KR6s0129_T_001-bkkxmlele76, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2540, length: 5, content: 抄三卷一卷, 甲: ''}
+  - {type: xml-element, offset: 2545, content: '', id: KR6s0129_T_001-bkkxmlele77, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2545, content: 　, id: KR6s0129_T_001-bkkind253}
+  - {type: xml-element, offset: 2547, content: '', id: itemT55p1143c1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1601}}
+  - {type: line-break, offset: 2547, content: '', id: KR6s0129_T_001-1143c17, ed: T, 'n': 1143c17}
+  - {type: xml-element, offset: 2547, content: '', id: itemT55p1143c1701, name: item, role: open, attrs: {'xml:id': itemT55p1143c1701}}
+  - {type: indent, offset: 2553, content: 　, id: KR6s0129_T_001-bkkind254}
+  - {type: punctuation, offset: 2553, content: 󱮢, id: KR6s0129_T_001-bkkpn6}
+  - {type: variant, offset: 2553, length: 0, content: 󱮢, 甲: 充}
+  - {type: variant, offset: 2555, length: 1, content: 頻, 甲: 頴}
+  - {type: variant, offset: 2556, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2557, content: '', id: itemT55p1143c1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1701}}
+  - {type: line-break, offset: 2557, content: '', id: KR6s0129_T_001-1143c18, ed: T, 'n': 1143c18}
+  - {type: xml-element, offset: 2557, content: '', id: itemT55p1143c1801, name: item, role: open, attrs: {'xml:id': itemT55p1143c1801}}
+  - {type: indent, offset: 2563, content: 　, id: KR6s0129_T_001-bkkind255}
+  - {type: variant, offset: 2563, length: 1, content: 林, 甲: 茂林俊林}
+  - {type: xml-element, offset: 2564, content: '', id: itemT55p1143c1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1801}}
+  - {type: line-break, offset: 2564, content: '', id: KR6s0129_T_001-1143c19, ed: T, 'n': 1143c19}
+  - {type: xml-element, offset: 2564, content: '', id: itemT55p1143c1901, name: item, role: open, attrs: {'xml:id': itemT55p1143c1901}}
+  - {type: variant, offset: 2565, length: 1, content: 略, 甲: 論}
+  - {type: xml-element, offset: 2570, content: '', id: itemT55p1143c1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c1901}}
+  - {type: line-break, offset: 2570, content: '', id: KR6s0129_T_001-1143c20, ed: T, 'n': 1143c20}
+  - {type: xml-element, offset: 2570, content: '', id: itemT55p1143c2001, name: item, role: open, attrs: {'xml:id': itemT55p1143c2001}}
+  - {type: variant, offset: 2571, length: 1, content: 疏, 甲: 論疏}
+  - {type: indent, offset: 2575, content: 　, id: KR6s0129_T_001-bkkind256}
+  - {type: xml-element, offset: 2577, content: '', id: itemT55p1143c2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2001}}
+  - {type: line-break, offset: 2577, content: '', id: KR6s0129_T_001-1143c21, ed: T, 'n': 1143c21}
+  - {type: xml-element, offset: 2577, content: '', id: itemT55p1143c2101, name: item, role: open, attrs: {'xml:id': itemT55p1143c2101}}
+  - {type: variant, offset: 2578, length: 1, content: 疏, 甲: 論疏}
+  - {type: indent, offset: 2582, content: 　, id: KR6s0129_T_001-bkkind257}
+  - {type: variant, offset: 2582, length: 3, content: 法隆寺, 甲: ''}
+  - {type: xml-element, offset: 2587, content: '', id: itemT55p1143c2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2101}}
+  - {type: line-break, offset: 2587, content: '', id: KR6s0129_T_001-1143c22, ed: T, 'n': 1143c22}
+  - {type: xml-element, offset: 2587, content: '', id: itemT55p1143c2201, name: item, role: open, attrs: {'xml:id': itemT55p1143c2201}}
+  - {type: variant, offset: 2588, length: 1, content: 明, 甲: 論明}
+  - {type: xml-element, offset: 2593, content: '', id: KR6s0129_T_001-bkkxmlele78, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2593, length: 7, content: 分本末為十二卷, 甲: ''}
+  - {type: xml-element, offset: 2600, content: '', id: KR6s0129_T_001-bkkxmlele79, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2600, content: 　, id: KR6s0129_T_001-bkkind258}
+  - {type: xml-element, offset: 2602, content: '', id: itemT55p1143c2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2201}}
+  - {type: line-break, offset: 2602, content: '', id: KR6s0129_T_001-1143c23, ed: T, 'n': 1143c23}
+  - {type: xml-element, offset: 2602, content: '', id: itemT55p1143c2301, name: item, role: open, attrs: {'xml:id': itemT55p1143c2301}}
+  - {type: xml-element, offset: 2607, content: '', id: KR6s0129_T_001-bkkxmlele80, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2607, length: 11, content: 或云清記此師本名俊清故, 甲: 或清記云}
+  - {type: xml-element, offset: 2622, content: '', id: KR6s0129_T_001-bkkxmlele81, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2622, content: 　, id: KR6s0129_T_001-bkkind259}
+  - {type: xml-element, offset: 2623, content: '', id: itemT55p1143c2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2301}}
+  - {type: line-break, offset: 2623, content: '', id: KR6s0129_T_001-1143c24, ed: T, 'n': 1143c24}
+  - {type: xml-element, offset: 2623, content: '', id: itemT55p1143c2401, name: item, role: open, attrs: {'xml:id': itemT55p1143c2401}}
+  - {type: xml-element, offset: 2629, content: '', id: KR6s0129_T_001-bkkxmlele82, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 2649, content: '', id: KR6s0129_T_001-bkkxmlele83, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 2649, content: '', id: itemT55p1143c2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2401}}
+  - {type: line-break, offset: 2649, content: '', id: KR6s0129_T_001-1143c25, ed: T, 'n': 1143c25}
+  - {type: xml-element, offset: 2649, content: '', id: itemT55p1143c2501, name: item, role: open, attrs: {'xml:id': itemT55p1143c2501}}
+  - {type: xml-element, offset: 2654, content: '', id: itemT55p1143c2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2501}}
+  - {type: line-break, offset: 2654, content: '', id: KR6s0129_T_001-1143c26, ed: T, 'n': 1143c26}
+  - {type: xml-element, offset: 2654, content: '', id: itemT55p1143c2601, name: item, role: open, attrs: {'xml:id': itemT55p1143c2601}}
+  - {type: variant, offset: 2655, length: 1, content: 疏, 甲: 疏記}
+  - {type: indent, offset: 2658, content: 　, id: KR6s0129_T_001-bkkind260}
+  - {type: xml-element, offset: 2660, content: '', id: KR6s0129_T_001-bkkxmlele84, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2660, length: 4, content: 未詳可勘, 甲: ''}
+  - {type: xml-element, offset: 2664, content: '', id: KR6s0129_T_001-bkkxmlele85, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 2664, content: '', id: itemT55p1143c2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2601}}
+  - {type: line-break, offset: 2664, content: '', id: KR6s0129_T_001-1143c27, ed: T, 'n': 1143c27}
+  - {type: xml-element, offset: 2664, content: '', id: itemT55p1143c2701, name: item, role: open, attrs: {'xml:id': itemT55p1143c2701}}
+  - {type: indent, offset: 2672, content: 　, id: KR6s0129_T_001-bkkind261}
+  - {type: xml-element, offset: 2674, content: '', id: itemT55p1143c2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2701}}
+  - {type: line-break, offset: 2674, content: '', id: KR6s0129_T_001-1143c28, ed: T, 'n': 1143c28}
+  - {type: xml-element, offset: 2674, content: '', id: itemT55p1143c2801, name: item, role: open, attrs: {'xml:id': itemT55p1143c2801}}
+  - {type: xml-element, offset: 2679, content: '', id: itemT55p1143c2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2801}}
+  - {type: line-break, offset: 2679, content: '', id: KR6s0129_T_001-1143c29, ed: T, 'n': 1143c29}
+  - {type: xml-element, offset: 2679, content: '', id: itemT55p1143c2901, name: item, role: open, attrs: {'xml:id': itemT55p1143c2901}}
+  - {type: xml-element, offset: 2687, content: '', id: itemT55p1143c2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1143c2901}}
+  - {type: page-break, offset: 2687, content: '', id: KR6s0129_T_001-1144a, 'n': 1144a, ed: T, source_xml_id: T55.2181.1144a}
+  - {type: line-break, offset: 2687, content: '', id: KR6s0129_T_001-1144a01, ed: T, 'n': 1144a01}
+  - {type: xml-element, offset: 2687, content: '', id: itemT55p1144a0101, name: item, role: open, attrs: {'xml:id': itemT55p1144a0101}}
+  - {type: indent, offset: 2691, content: 　, id: KR6s0129_T_001-bkkind262}
+  - {type: xml-element, offset: 2695, content: '', id: itemT55p1144a0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0101}}
+  - {type: line-break, offset: 2695, content: '', id: KR6s0129_T_001-1144a02, ed: T, 'n': 1144a02}
+  - {type: xml-element, offset: 2695, content: '', id: itemT55p1144a0201, name: item, role: open, attrs: {'xml:id': itemT55p1144a0201}}
+  - {type: indent, offset: 2703, content: 　, id: KR6s0129_T_001-bkkind263}
+  - {type: xml-element, offset: 2708, content: '', id: itemT55p1144a0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0201}}
+  - {type: line-break, offset: 2708, content: '', id: KR6s0129_T_001-1144a03, ed: T, 'n': 1144a03}
+  - {type: xml-element, offset: 2708, content: '', id: itemT55p1144a0301, name: item, role: open, attrs: {'xml:id': itemT55p1144a0301}}
+  - {type: variant, offset: 2709, length: 1, content: 丈, 甲: 文}
+  - {type: indent, offset: 2715, content: 　, id: KR6s0129_T_001-bkkind264}
+  - {type: xml-element, offset: 2717, content: '', id: itemT55p1144a0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0301}}
+  - {type: line-break, offset: 2717, content: '', id: KR6s0129_T_001-1144a04, ed: T, 'n': 1144a04}
+  - {type: xml-element, offset: 2717, content: '', id: itemT55p1144a0401, name: item, role: open, attrs: {'xml:id': itemT55p1144a0401}}
+  - {type: xml-element, offset: 2723, content: '', id: KR6s0129_T_001-bkkxmlele86, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 2726, content: '', id: KR6s0129_T_001-bkkxmlele87, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 2726, content: '', id: KR6s0129_T_001-bkkxmlele88, name: byline, role: open, attrs: {'cb:type': author}}
+  - {type: variant, offset: 2727, length: 1, content: 壽, 甲: ''}
+  - {type: xml-element, offset: 2731, content: '', id: KR6s0129_T_001-bkkxmlele89, name: byline, role: close, attrs: {'cb:type': author}}
+  - {type: xml-element, offset: 2731, content: '', id: itemT55p1144a0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0401}}
+  - {type: line-break, offset: 2731, content: '', id: KR6s0129_T_001-1144a05, ed: T, 'n': 1144a05}
+  - {type: xml-element, offset: 2731, content: '', id: itemT55p1144a0501, name: item, role: open, attrs: {'xml:id': itemT55p1144a0501}}
+  - {type: xml-element, offset: 2735, content: '', id: KR6s0129_T_001-bkkxmlele90, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2735, length: 3, content: 亦云抄, 甲: ''}
+  - {type: xml-element, offset: 2738, content: '', id: KR6s0129_T_001-bkkxmlele91, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2738, content: 　, id: KR6s0129_T_001-bkkind265}
+  - {type: xml-element, offset: 2740, content: '', id: itemT55p1144a0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0501}}
+  - {type: line-break, offset: 2740, content: '', id: KR6s0129_T_001-1144a06, ed: T, 'n': 1144a06}
+  - {type: xml-element, offset: 2740, content: '', id: itemT55p1144a0601, name: item, role: open, attrs: {'xml:id': itemT55p1144a0601}}
+  - {type: indent, offset: 2744, content: 　, id: KR6s0129_T_001-bkkind266}
+  - {type: xml-element, offset: 2746, content: '', id: itemT55p1144a0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0601}}
+  - {type: line-break, offset: 2746, content: '', id: KR6s0129_T_001-1144a07, ed: T, 'n': 1144a07}
+  - {type: xml-element, offset: 2746, content: '', id: itemT55p1144a0701, name: item, role: open, attrs: {'xml:id': itemT55p1144a0701}}
+  - {type: indent, offset: 2750, content: 　, id: KR6s0129_T_001-bkkind267}
+  - {type: variant, offset: 2750, length: 1, content: 首, 甲: 智周}
+  - {type: xml-element, offset: 2751, content: '', id: itemT55p1144a0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0701}}
+  - {type: line-break, offset: 2751, content: '', id: KR6s0129_T_001-1144a08, ed: T, 'n': 1144a08}
+  - {type: xml-element, offset: 2751, content: '', id: itemT55p1144a0801, name: item, role: open, attrs: {'xml:id': itemT55p1144a0801}}
+  - {type: indent, offset: 2755, content: 　, id: KR6s0129_T_001-bkkind268}
+  - {type: variant, offset: 2755, length: 2, content: 俊清, 甲: 道憲}
+  - {type: xml-element, offset: 2757, content: '', id: itemT55p1144a0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0801}}
+  - {type: line-break, offset: 2757, content: '', id: KR6s0129_T_001-1144a09, ed: T, 'n': 1144a09}
+  - {type: xml-element, offset: 2757, content: '', id: itemT55p1144a0901, name: item, role: open, attrs: {'xml:id': itemT55p1144a0901}}
+  - {type: indent, offset: 2761, content: 　, id: KR6s0129_T_001-bkkind269}
+  - {type: variant, offset: 2761, length: 1, content: 琳, 甲: 俊清}
+  - {type: xml-element, offset: 2762, content: '', id: itemT55p1144a0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a0901}}
+  - {type: line-break, offset: 2762, content: '', id: KR6s0129_T_001-1144a10, ed: T, 'n': 1144a10}
+  - {type: xml-element, offset: 2762, content: '', id: itemT55p1144a1001, name: item, role: open, attrs: {'xml:id': itemT55p1144a1001}}
+  - {type: indent, offset: 2766, content: 　, id: KR6s0129_T_001-bkkind270}
+  - {type: variant, offset: 2766, length: 2, content: 道憲, 甲: 琳}
+  - {type: xml-element, offset: 2768, content: '', id: itemT55p1144a1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1001}}
+  - {type: line-break, offset: 2768, content: '', id: KR6s0129_T_001-1144a11, ed: T, 'n': 1144a11}
+  - {type: xml-element, offset: 2768, content: '', id: itemT55p1144a1101, name: item, role: open, attrs: {'xml:id': itemT55p1144a1101}}
+  - {type: variant, offset: 2769, length: 1, content: 抄, 甲: 鈔}
+  - {type: xml-element, offset: 2772, content: '', id: itemT55p1144a1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1101}}
+  - {type: line-break, offset: 2772, content: '', id: KR6s0129_T_001-1144a12, ed: T, 'n': 1144a12}
+  - {type: xml-element, offset: 2772, content: '', id: itemT55p1144a1201, name: item, role: open, attrs: {'xml:id': itemT55p1144a1201}}
+  - {type: variant, offset: 2776, length: 1, content: 卷, 甲: 卷檉生修圓}
+  - {type: xml-element, offset: 2777, content: '', id: itemT55p1144a1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1201}}
+  - {type: line-break, offset: 2777, content: '', id: KR6s0129_T_001-1144a13, ed: T, 'n': 1144a13}
+  - {type: xml-element, offset: 2777, content: '', id: itemT55p1144a1301, name: item, role: open, attrs: {'xml:id': itemT55p1144a1301}}
+  - {type: variant, offset: 2777, length: 9, content: 同鈔集二卷　檉生修因, 甲: ''}
+  - {type: indent, offset: 2782, content: 　, id: KR6s0129_T_001-bkkind271}
+  - {type: substitution, offset: 2782, original: 檉, replacement: 柳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3407}}
+  - {type: xml-element, offset: 2786, content: '', id: itemT55p1144a1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1301}}
+  - {type: line-break, offset: 2786, content: '', id: KR6s0129_T_001-1144a14, ed: T, 'n': 1144a14}
+  - {type: xml-element, offset: 2786, content: '', id: itemT55p1144a1401, name: item, role: open, attrs: {'xml:id': itemT55p1144a1401}}
+  - {type: indent, offset: 2791, content: 　, id: KR6s0129_T_001-bkkind272}
+  - {type: xml-element, offset: 2793, content: '', id: itemT55p1144a1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1401}}
+  - {type: line-break, offset: 2793, content: '', id: KR6s0129_T_001-1144a15, ed: T, 'n': 1144a15}
+  - {type: xml-element, offset: 2793, content: '', id: itemT55p1144a1501, name: item, role: open, attrs: {'xml:id': itemT55p1144a1501}}
+  - {type: indent, offset: 2797, content: 　, id: KR6s0129_T_001-bkkind273}
+  - {type: xml-element, offset: 2798, content: '', id: itemT55p1144a1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1501}}
+  - {type: line-break, offset: 2798, content: '', id: KR6s0129_T_001-1144a16, ed: T, 'n': 1144a16}
+  - {type: xml-element, offset: 2798, content: '', id: itemT55p1144a1601, name: item, role: open, attrs: {'xml:id': itemT55p1144a1601}}
+  - {type: variant, offset: 2801, length: 1, content: 記, 甲: 抄}
+  - {type: xml-element, offset: 2804, content: '', id: KR6s0129_T_001-bkkxmlele92, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2804, length: 3, content: 亦云抄, 甲: ''}
+  - {type: xml-element, offset: 2807, content: '', id: KR6s0129_T_001-bkkxmlele93, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 2807, content: 　, id: KR6s0129_T_001-bkkind274}
+  - {type: xml-element, offset: 2809, content: '', id: itemT55p1144a1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1601}}
+  - {type: line-break, offset: 2809, content: '', id: KR6s0129_T_001-1144a17, ed: T, 'n': 1144a17}
+  - {type: xml-element, offset: 2809, content: '', id: itemT55p1144a1701, name: item, role: open, attrs: {'xml:id': itemT55p1144a1701}}
+  - {type: indent, offset: 2813, content: 　, id: KR6s0129_T_001-bkkind275}
+  - {type: variant, offset: 2813, length: 1, content: 周, 甲: 周法}
+  - {type: xml-element, offset: 2814, content: '', id: itemT55p1144a1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1701}}
+  - {type: line-break, offset: 2814, content: '', id: KR6s0129_T_001-1144a18, ed: T, 'n': 1144a18}
+  - {type: xml-element, offset: 2814, content: '', id: itemT55p1144a1801, name: item, role: open, attrs: {'xml:id': itemT55p1144a1801}}
+  - {type: variant, offset: 2815, length: 1, content: 鈔, 甲: 抄}
+  - {type: xml-element, offset: 2818, content: '', id: itemT55p1144a1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1801}}
+  - {type: line-break, offset: 2818, content: '', id: KR6s0129_T_001-1144a19, ed: T, 'n': 1144a19}
+  - {type: xml-element, offset: 2818, content: '', id: itemT55p1144a1901, name: item, role: open, attrs: {'xml:id': itemT55p1144a1901}}
+  - {type: indent, offset: 2822, content: 　, id: KR6s0129_T_001-bkkind276}
+  - {type: variant, offset: 2822, length: 1, content: 沸, 甲: 拂}
+  - {type: xml-element, offset: 2824, content: '', id: itemT55p1144a1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a1901}}
+  - {type: line-break, offset: 2824, content: '', id: KR6s0129_T_001-1144a20, ed: T, 'n': 1144a20}
+  - {type: xml-element, offset: 2824, content: '', id: itemT55p1144a2001, name: item, role: open, attrs: {'xml:id': itemT55p1144a2001}}
+  - {type: indent, offset: 2829, content: 　, id: KR6s0129_T_001-bkkind277}
+  - {type: xml-element, offset: 2831, content: '', id: itemT55p1144a2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2001}}
+  - {type: line-break, offset: 2831, content: '', id: KR6s0129_T_001-1144a21, ed: T, 'n': 1144a21}
+  - {type: xml-element, offset: 2831, content: '', id: itemT55p1144a2101, name: item, role: open, attrs: {'xml:id': itemT55p1144a2101}}
+  - {type: indent, offset: 2835, content: 　, id: KR6s0129_T_001-bkkind278}
+  - {type: variant, offset: 2835, length: 1, content: 釋, 甲: 擇}
+  - {type: substitution, offset: 2836, original: 隣, replacement: 鄰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0357}}
+  - {type: xml-element, offset: 2837, content: '', id: itemT55p1144a2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2101}}
+  - {type: line-break, offset: 2837, content: '', id: KR6s0129_T_001-1144a22, ed: T, 'n': 1144a22}
+  - {type: xml-element, offset: 2837, content: '', id: itemT55p1144a2201, name: item, role: open, attrs: {'xml:id': itemT55p1144a2201}}
+  - {type: indent, offset: 2845, content: 　, id: KR6s0129_T_001-bkkind279}
+  - {type: xml-element, offset: 2847, content: '', id: itemT55p1144a2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2201}}
+  - {type: line-break, offset: 2847, content: '', id: KR6s0129_T_001-1144a23, ed: T, 'n': 1144a23}
+  - {type: xml-element, offset: 2847, content: '', id: itemT55p1144a2301, name: item, role: open, attrs: {'xml:id': itemT55p1144a2301}}
+  - {type: indent, offset: 2853, content: 　, id: KR6s0129_T_001-bkkind280}
+  - {type: variant, offset: 2858, length: 2, content: 律師, 甲: ''}
+  - {type: xml-element, offset: 2860, content: '', id: itemT55p1144a2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2301}}
+  - {type: line-break, offset: 2860, content: '', id: KR6s0129_T_001-1144a24, ed: T, 'n': 1144a24}
+  - {type: xml-element, offset: 2860, content: '', id: itemT55p1144a2401, name: item, role: open, attrs: {'xml:id': itemT55p1144a2401}}
+  - {type: indent, offset: 2866, content: 　, id: KR6s0129_T_001-bkkind281}
+  - {type: xml-element, offset: 2868, content: '', id: itemT55p1144a2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2401}}
+  - {type: line-break, offset: 2868, content: '', id: KR6s0129_T_001-1144a25, ed: T, 'n': 1144a25}
+  - {type: xml-element, offset: 2868, content: '', id: itemT55p1144a2501, name: item, role: open, attrs: {'xml:id': itemT55p1144a2501}}
+  - {type: variant, offset: 2868, length: 1, content: 答, 甲: 三}
+  - {type: indent, offset: 2873, content: 　, id: KR6s0129_T_001-bkkind282}
+  - {type: xml-element, offset: 2878, content: '', id: itemT55p1144a2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2501}}
+  - {type: line-break, offset: 2878, content: '', id: KR6s0129_T_001-1144a26, ed: T, 'n': 1144a26}
+  - {type: xml-element, offset: 2878, content: '', id: itemT55p1144a2601, name: item, role: open, attrs: {'xml:id': itemT55p1144a2601}}
+  - {type: xml-element, offset: 2884, content: '', id: itemT55p1144a2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2601}}
+  - {type: line-break, offset: 2884, content: '', id: KR6s0129_T_001-1144a27, ed: T, 'n': 1144a27}
+  - {type: xml-element, offset: 2884, content: '', id: itemT55p1144a2701, name: item, role: open, attrs: {'xml:id': itemT55p1144a2701}}
+  - {type: variant, offset: 2884, length: 10, content: 唯識比量集記一卷　願建, 甲: 唯識比量遣偽興真章一卷行賀}
+  - {type: indent, offset: 2892, content: 　, id: KR6s0129_T_001-bkkind283}
+  - {type: xml-element, offset: 2894, content: '', id: itemT55p1144a2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2701}}
+  - {type: line-break, offset: 2894, content: '', id: KR6s0129_T_001-1144a28, ed: T, 'n': 1144a28}
+  - {type: xml-element, offset: 2894, content: '', id: itemT55p1144a2801, name: item, role: open, attrs: {'xml:id': itemT55p1144a2801}}
+  - {type: variant, offset: 2894, length: 13, content: 唯識比量遣偽興真章一卷　行賀, 甲: 唯識比量集記一卷願建}
+  - {type: substitution, offset: 2899, original: 偽, replacement: 僞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4358}}
+  - {type: indent, offset: 2905, content: 　, id: KR6s0129_T_001-bkkind284}
+  - {type: xml-element, offset: 2907, content: '', id: itemT55p1144a2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2801}}
+  - {type: line-break, offset: 2907, content: '', id: KR6s0129_T_001-1144a29, ed: T, 'n': 1144a29}
+  - {type: xml-element, offset: 2907, content: '', id: itemT55p1144a2901, name: item, role: open, attrs: {'xml:id': itemT55p1144a2901}}
+  - {type: indent, offset: 2915, content: 　, id: KR6s0129_T_001-bkkind285}
+  - {type: variant, offset: 2915, length: 2, content: 願建, 甲: 同上}
+  - {type: xml-element, offset: 2917, content: '', id: itemT55p1144a2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144a2901}}
+  - {type: page-break, offset: 2917, content: '', id: KR6s0129_T_001-1144b, 'n': 1144b, ed: T, source_xml_id: T55.2181.1144b}
+  - {type: line-break, offset: 2917, content: '', id: KR6s0129_T_001-1144b01, ed: T, 'n': 1144b01}
+  - {type: xml-element, offset: 2917, content: '', id: itemT55p1144b0101, name: item, role: open, attrs: {'xml:id': itemT55p1144b0101}}
+  - {type: variant, offset: 2921, length: 1, content: 一, 甲: 二}
+  - {type: indent, offset: 2923, content: 　, id: KR6s0129_T_001-bkkind286}
+  - {type: variant, offset: 2926, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2927, content: '', id: itemT55p1144b0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0101}}
+  - {type: line-break, offset: 2927, content: '', id: KR6s0129_T_001-1144b02, ed: T, 'n': 1144b02}
+  - {type: xml-element, offset: 2927, content: '', id: itemT55p1144b0201, name: item, role: open, attrs: {'xml:id': itemT55p1144b0201}}
+  - {type: substitution, offset: 2928, original: 毘, replacement: 毗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4510}}
+  - {type: variant, offset: 2930, length: 2, content: 娑抄, 甲: 沙論}
+  - {type: xml-element, offset: 2934, content: '', id: itemT55p1144b0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0201}}
+  - {type: line-break, offset: 2934, content: '', id: KR6s0129_T_001-1144b03, ed: T, 'n': 1144b03}
+  - {type: xml-element, offset: 2934, content: '', id: itemT55p1144b0301, name: item, role: open, attrs: {'xml:id': itemT55p1144b0301}}
+  - {type: indent, offset: 2940, content: 　, id: KR6s0129_T_001-bkkind287}
+  - {type: variant, offset: 2943, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2944, content: '', id: itemT55p1144b0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0301}}
+  - {type: line-break, offset: 2944, content: '', id: KR6s0129_T_001-1144b04, ed: T, 'n': 1144b04}
+  - {type: xml-element, offset: 2944, content: '', id: itemT55p1144b0401, name: item, role: open, attrs: {'xml:id': itemT55p1144b0401}}
+  - {type: indent, offset: 2950, content: 　, id: KR6s0129_T_001-bkkind288}
+  - {type: variant, offset: 2953, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2954, content: '', id: itemT55p1144b0401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0401}}
+  - {type: line-break, offset: 2954, content: '', id: KR6s0129_T_001-1144b05, ed: T, 'n': 1144b05}
+  - {type: xml-element, offset: 2954, content: '', id: itemT55p1144b0501, name: item, role: open, attrs: {'xml:id': itemT55p1144b0501}}
+  - {type: indent, offset: 2960, content: 　, id: KR6s0129_T_001-bkkind289}
+  - {type: xml-element, offset: 2962, content: '', id: itemT55p1144b0501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0501}}
+  - {type: line-break, offset: 2962, content: '', id: KR6s0129_T_001-1144b06, ed: T, 'n': 1144b06}
+  - {type: xml-element, offset: 2962, content: '', id: itemT55p1144b0601, name: item, role: open, attrs: {'xml:id': itemT55p1144b0601}}
+  - {type: variant, offset: 2962, length: 1, content: 頌, 甲: 同頌}
+  - {type: indent, offset: 2967, content: 　, id: KR6s0129_T_001-bkkind290}
+  - {type: xml-element, offset: 2969, content: '', id: itemT55p1144b0601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0601}}
+  - {type: line-break, offset: 2969, content: '', id: KR6s0129_T_001-1144b07, ed: T, 'n': 1144b07}
+  - {type: xml-element, offset: 2969, content: '', id: itemT55p1144b0701, name: item, role: open, attrs: {'xml:id': itemT55p1144b0701}}
+  - {type: variant, offset: 2970, length: 1, content: 抄, 甲: 鈔}
+  - {type: indent, offset: 2973, content: 　, id: KR6s0129_T_001-bkkind291}
+  - {type: variant, offset: 2973, length: 1, content: 惠, 甲: 慧}
+  - {type: xml-element, offset: 2975, content: '', id: itemT55p1144b0701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0701}}
+  - {type: line-break, offset: 2975, content: '', id: KR6s0129_T_001-1144b08, ed: T, 'n': 1144b08}
+  - {type: xml-element, offset: 2975, content: '', id: itemT55p1144b0801, name: item, role: open, attrs: {'xml:id': itemT55p1144b0801}}
+  - {type: variant, offset: 2975, length: 1, content: 順, 甲: 同論記十五卷又云疏大乘寶同論疏十五卷神泰順}
+  - {type: variant, offset: 2978, length: 1, content: 論, 甲: 論鈔五卷}
+  - {type: indent, offset: 2979, content: 　, id: KR6s0129_T_001-bkkind292}
+  - {type: variant, offset: 2980, length: 1, content: 瑜, 甲: 喻}
+  - {type: xml-element, offset: 2981, content: '', id: itemT55p1144b0801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0801}}
+  - {type: line-break, offset: 2981, content: '', id: KR6s0129_T_001-1144b09, ed: T, 'n': 1144b09}
+  - {type: xml-element, offset: 2981, content: '', id: itemT55p1144b0901, name: item, role: open, attrs: {'xml:id': itemT55p1144b0901}}
+  - {type: variant, offset: 2981, length: 1, content: 大, 甲: 弘仁格云大}
+  - {type: variant, offset: 2985, length: 1, content: 林, 甲: 義林}
+  - {type: indent, offset: 2989, content: 　, id: KR6s0129_T_001-bkkind293}
+  - {type: variant, offset: 2992, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 2993, content: '', id: itemT55p1144b0901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b0901}}
+  - {type: line-break, offset: 2993, content: '', id: KR6s0129_T_001-1144b10, ed: T, 'n': 1144b10}
+  - {type: xml-element, offset: 2993, content: '', id: itemT55p1144b1001, name: item, role: open, attrs: {'xml:id': itemT55p1144b1001}}
+  - {type: xml-element, offset: 3001, content: '', id: KR6s0129_T_001-bkkxmlele94, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 3001, length: 12, content: 私云是上法苑林章內別章歟, 甲: ''}
+  - {type: xml-element, offset: 3013, content: '', id: KR6s0129_T_001-bkkxmlele95, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 3013, content: 　, id: KR6s0129_T_001-bkkind294}
+  - {type: variant, offset: 3013, length: 4, content: 大乘基撰, 甲: 同上}
+  - {type: xml-element, offset: 3017, content: '', id: itemT55p1144b1001_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1001}}
+  - {type: line-break, offset: 3017, content: '', id: KR6s0129_T_001-1144b11, ed: T, 'n': 1144b11}
+  - {type: xml-element, offset: 3017, content: '', id: itemT55p1144b1101, name: item, role: open, attrs: {'xml:id': itemT55p1144b1101}}
+  - {type: xml-element, offset: 3021, content: '', id: KR6s0129_T_001-bkkxmlele96, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 3021, length: 1, content: 亦, 甲: 亦云}
+  - {type: xml-element, offset: 3025, content: '', id: KR6s0129_T_001-bkkxmlele97, name: note, role: close, attrs: {place: inline}}
+  - {type: indent, offset: 3025, content: 　, id: KR6s0129_T_001-bkkind295}
+  - {type: xml-element, offset: 3027, content: '', id: itemT55p1144b1101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1101}}
+  - {type: line-break, offset: 3027, content: '', id: KR6s0129_T_001-1144b12, ed: T, 'n': 1144b12}
+  - {type: xml-element, offset: 3027, content: '', id: itemT55p1144b1201, name: item, role: open, attrs: {'xml:id': itemT55p1144b1201}}
+  - {type: punctuation, offset: 3030, content: □, id: KR6s0129_T_001-bkkpn7}
+  - {type: variant, offset: 3030, length: 1, content: □卷, 甲: ''}
+  - {type: indent, offset: 3031, content: 　, id: KR6s0129_T_001-bkkind296}
+  - {type: xml-element, offset: 3033, content: '', id: itemT55p1144b1201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1201}}
+  - {type: line-break, offset: 3033, content: '', id: KR6s0129_T_001-1144b13, ed: T, 'n': 1144b13}
+  - {type: xml-element, offset: 3033, content: '', id: itemT55p1144b1301, name: item, role: open, attrs: {'xml:id': itemT55p1144b1301}}
+  - {type: punctuation, offset: 3036, content: □, id: KR6s0129_T_001-bkkpn8}
+  - {type: variant, offset: 3036, length: 1, content: □卷, 甲: ''}
+  - {type: indent, offset: 3037, content: 　, id: KR6s0129_T_001-bkkind297}
+  - {type: xml-element, offset: 3039, content: '', id: itemT55p1144b1301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1301}}
+  - {type: line-break, offset: 3039, content: '', id: KR6s0129_T_001-1144b14, ed: T, 'n': 1144b14}
+  - {type: xml-element, offset: 3039, content: '', id: itemT55p1144b1401, name: item, role: open, attrs: {'xml:id': itemT55p1144b1401}}
+  - {type: indent, offset: 3043, content: 　, id: KR6s0129_T_001-bkkind298}
+  - {type: xml-element, offset: 3045, content: '', id: itemT55p1144b1401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1401}}
+  - {type: line-break, offset: 3045, content: '', id: KR6s0129_T_001-1144b15, ed: T, 'n': 1144b15}
+  - {type: xml-element, offset: 3045, content: '', id: itemT55p1144b1501, name: item, role: open, attrs: {'xml:id': itemT55p1144b1501}}
+  - {type: indent, offset: 3051, content: 　, id: KR6s0129_T_001-bkkind299}
+  - {type: xml-element, offset: 3053, content: '', id: itemT55p1144b1501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1501}}
+  - {type: line-break, offset: 3053, content: '', id: KR6s0129_T_001-1144b16, ed: T, 'n': 1144b16}
+  - {type: xml-element, offset: 3053, content: '', id: itemT55p1144b1601, name: item, role: open, attrs: {'xml:id': itemT55p1144b1601}}
+  - {type: variant, offset: 3057, length: 1, content: 章, 甲: 廣章}
+  - {type: indent, offset: 3061, content: 　, id: KR6s0129_T_001-bkkind300}
+  - {type: xml-element, offset: 3063, content: '', id: itemT55p1144b1601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1601}}
+  - {type: line-break, offset: 3063, content: '', id: KR6s0129_T_001-1144b17, ed: T, 'n': 1144b17}
+  - {type: xml-element, offset: 3063, content: '', id: itemT55p1144b1701, name: item, role: open, attrs: {'xml:id': itemT55p1144b1701}}
+  - {type: variant, offset: 3069, length: 1, content: 論, 甲: 章}
+  - {type: indent, offset: 3072, content: 　, id: KR6s0129_T_001-bkkind301}
+  - {type: xml-element, offset: 3074, content: '', id: itemT55p1144b1701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1701}}
+  - {type: line-break, offset: 3074, content: '', id: KR6s0129_T_001-1144b18, ed: T, 'n': 1144b18}
+  - {type: xml-element, offset: 3074, content: '', id: itemT55p1144b1801, name: item, role: open, attrs: {'xml:id': itemT55p1144b1801}}
+  - {type: indent, offset: 3081, content: 　, id: KR6s0129_T_001-bkkind302}
+  - {type: variant, offset: 3083, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 3084, content: '', id: itemT55p1144b1801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1801}}
+  - {type: line-break, offset: 3084, content: '', id: KR6s0129_T_001-1144b19, ed: T, 'n': 1144b19}
+  - {type: xml-element, offset: 3084, content: '', id: itemT55p1144b1901, name: item, role: open, attrs: {'xml:id': itemT55p1144b1901}}
+  - {type: indent, offset: 3091, content: 　, id: KR6s0129_T_001-bkkind303}
+  - {type: xml-element, offset: 3093, content: '', id: itemT55p1144b1901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b1901}}
+  - {type: line-break, offset: 3093, content: '', id: KR6s0129_T_001-1144b20, ed: T, 'n': 1144b20}
+  - {type: xml-element, offset: 3093, content: '', id: itemT55p1144b2001, name: item, role: open, attrs: {'xml:id': itemT55p1144b2001}}
+  - {type: indent, offset: 3100, content: 　, id: KR6s0129_T_001-bkkind304}
+  - {type: variant, offset: 3102, length: 1, content: 撰, 甲: ''}
+  - {type: xml-element, offset: 3103, content: '', id: itemT55p1144b2001_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2001}}
+  - {type: line-break, offset: 3103, content: '', id: KR6s0129_T_001-1144b21, ed: T, 'n': 1144b21}
+  - {type: xml-element, offset: 3103, content: '', id: itemT55p1144b2101, name: item, role: open, attrs: {'xml:id': itemT55p1144b2101}}
+  - {type: indent, offset: 3111, content: 　, id: KR6s0129_T_001-bkkind305}
+  - {type: xml-element, offset: 3113, content: '', id: itemT55p1144b2101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2101}}
+  - {type: line-break, offset: 3113, content: '', id: KR6s0129_T_001-1144b22, ed: T, 'n': 1144b22}
+  - {type: xml-element, offset: 3113, content: '', id: itemT55p1144b2201, name: item, role: open, attrs: {'xml:id': itemT55p1144b2201}}
+  - {type: indent, offset: 3121, content: 　, id: KR6s0129_T_001-bkkind306}
+  - {type: xml-element, offset: 3123, content: '', id: itemT55p1144b2201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2201}}
+  - {type: line-break, offset: 3123, content: '', id: KR6s0129_T_001-1144b23, ed: T, 'n': 1144b23}
+  - {type: xml-element, offset: 3123, content: '', id: itemT55p1144b2301, name: item, role: open, attrs: {'xml:id': itemT55p1144b2301}}
+  - {type: indent, offset: 3129, content: 　, id: KR6s0129_T_001-bkkind307}
+  - {type: xml-element, offset: 3131, content: '', id: itemT55p1144b2301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2301}}
+  - {type: line-break, offset: 3131, content: '', id: KR6s0129_T_001-1144b24, ed: T, 'n': 1144b24}
+  - {type: xml-element, offset: 3131, content: '', id: itemT55p1144b2401, name: item, role: open, attrs: {'xml:id': itemT55p1144b2401}}
+  - {type: variant, offset: 3137, length: 1, content: 卷, 甲: 卷神昉}
+  - {type: xml-element, offset: 3138, content: '', id: itemT55p1144b2401_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2401}}
+  - {type: line-break, offset: 3138, content: '', id: KR6s0129_T_001-1144b25, ed: T, 'n': 1144b25}
+  - {type: xml-element, offset: 3138, content: '', id: itemT55p1144b2501, name: item, role: open, attrs: {'xml:id': itemT55p1144b2501}}
+  - {type: variant, offset: 3145, length: 1, content: 卷, 甲: 卷惠沼}
+  - {type: xml-element, offset: 3146, content: '', id: itemT55p1144b2501_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2501}}
+  - {type: line-break, offset: 3146, content: '', id: KR6s0129_T_001-1144b26, ed: T, 'n': 1144b26}
+  - {type: xml-element, offset: 3146, content: '', id: itemT55p1144b2601, name: item, role: open, attrs: {'xml:id': itemT55p1144b2601}}
+  - {type: variant, offset: 3153, length: 1, content: 卷, 甲: 卷遁倫}
+  - {type: xml-element, offset: 3154, content: '', id: itemT55p1144b2601_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2601}}
+  - {type: line-break, offset: 3154, content: '', id: KR6s0129_T_001-1144b27, ed: T, 'n': 1144b27}
+  - {type: xml-element, offset: 3154, content: '', id: itemT55p1144b2701, name: item, role: open, attrs: {'xml:id': itemT55p1144b2701}}
+  - {type: variant, offset: 3159, length: 1, content: 卷, 甲: 卷大乘基}
+  - {type: xml-element, offset: 3160, content: '', id: itemT55p1144b2701_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2701}}
+  - {type: line-break, offset: 3160, content: '', id: KR6s0129_T_001-1144b28, ed: T, 'n': 1144b28}
+  - {type: xml-element, offset: 3160, content: '', id: itemT55p1144b2801, name: item, role: open, attrs: {'xml:id': itemT55p1144b2801}}
+  - {type: xml-element, offset: 3166, content: '', id: itemT55p1144b2801_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2801}}
+  - {type: line-break, offset: 3166, content: '', id: KR6s0129_T_001-1144b29, ed: T, 'n': 1144b29}
+  - {type: xml-element, offset: 3166, content: '', id: itemT55p1144b2901, name: item, role: open, attrs: {'xml:id': itemT55p1144b2901}}
+  - {type: variant, offset: 3170, length: 1, content: 卷, 甲: 卷護命}
+  - {type: xml-element, offset: 3171, content: '', id: itemT55p1144b2901_end, name: item, role: close, attrs: {'xml:id': itemT55p1144b2901}}
+  - {type: page-break, offset: 3171, content: '', id: KR6s0129_T_001-1144c, 'n': 1144c, ed: T, source_xml_id: T55.2181.1144c}
+  - {type: line-break, offset: 3171, content: '', id: KR6s0129_T_001-1144c01, ed: T, 'n': 1144c01}
+  - {type: xml-element, offset: 3171, content: '', id: itemT55p1144c0101, name: item, role: open, attrs: {'xml:id': itemT55p1144c0101}}
+  - {type: variant, offset: 3179, length: 1, content: 卷, 甲: 卷玄應}
+  - {type: xml-element, offset: 3180, content: '', id: itemT55p1144c0101_end, name: item, role: close, attrs: {'xml:id': itemT55p1144c0101}}
+  - {type: line-break, offset: 3180, content: '', id: KR6s0129_T_001-1144c02, ed: T, 'n': 1144c02}
+  - {type: xml-element, offset: 3180, content: '', id: itemT55p1144c0201, name: item, role: open, attrs: {'xml:id': itemT55p1144c0201}}
+  - {type: xml-element, offset: 3188, content: '', id: KR6s0129_T_001-bkkxmlele98, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 3188, length: 24, content: 玄弉三藏渡天十七年間見聞百三十箇國記之歸唐翻譯之, 甲: ''}
+  - {type: xml-element, offset: 3212, content: '', id: KR6s0129_T_001-bkkxmlele99, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 3212, content: '', id: itemT55p1144c0201_end, name: item, role: close, attrs: {'xml:id': itemT55p1144c0201}}
+  - {type: line-break, offset: 3212, content: '', id: KR6s0129_T_001-1144c03, ed: T, 'n': 1144c03}
+  - {type: xml-element, offset: 3212, content: '', id: itemT55p1144c0301, name: item, role: open, attrs: {'xml:id': itemT55p1144c0301}}
+  - {type: variant, offset: 3214, length: 1, content: 大, 甲: ''}
+  - {type: xml-element, offset: 3222, content: '', id: itemT55p1144c0301_end, name: item, role: close, attrs: {'xml:id': itemT55p1144c0301}}
+  - {type: xml-element, offset: 3222, content: '', id: KR6s0129_T_001-bkkxmlele100, name: list, role: close, attrs: {rend: no-marker}}
+  - {type: line-break, offset: 3222, content: '', id: KR6s0129_T_001-1144c04, ed: T, 'n': 1144c04}
+  - {type: xml-element, offset: 3222, content: '', id: pT55p1144c0401, name: p, role: open, attrs: {'xml:id': pT55p1144c0401, style: 'margin-left:3em'}}
+  - {type: indent, offset: 3230, content: 　, id: KR6s0129_T_001-bkkind308}
+  - {type: xml-element, offset: 3235, content: '', id: pT55p1144c0401_end, name: p, role: close, attrs: {'xml:id': pT55p1144c0401, style: 'margin-left:3em'}}
+  - {type: line-break, offset: 3235, content: '', id: KR6s0129_T_001-1144c05, ed: T, 'n': 1144c05}
+  - {type: xml-element, offset: 3235, content: '', id: pT55p1144c0501, name: p, role: open, attrs: {'xml:id': pT55p1144c0501, style: 'margin-left:4em'}}
+  - {type: variant, offset: 3240, length: 1, content: 之, 甲: 之都合三百四十二部卷都千五百十九}
+  - {type: xml-element, offset: 3241, content: '', id: pT55p1144c0501_end, name: p, role: close, attrs: {'xml:id': pT55p1144c0501, style: 'margin-left:4em'}}
+  back: []
+hash: sha256:a4f3e1cff5c35b7a803b96c593544a2b471755ae02a15a7206735408745e0de9

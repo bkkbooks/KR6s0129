@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6s0129/v1
+canonical_location: https://kanripo.org/bkk/KR6s0129/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 注進法相宗章疏
+  identifiers:
+    alt_id:
+    - T55n2181
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2181.xml
+    old_id: T55n2181
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0129_000.yaml, hash: 'sha256:9c0d926e0c7ca46bc6fe90f67127f0f76506eff31b6073d8020f017892183fd6'}
+  - {seq: 1, filename: KR6s0129_001.yaml, hash: 'sha256:9e3b8f69a1a7999363af302bbbecb5194f87bdfb541d0f74b61acc5de3557f58'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0129_001.markers.yaml, hash: 'sha256:a4f3e1cff5c35b7a803b96c593544a2b471755ae02a15a7206735408745e0de9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0129_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3241
+  label: 注進法相宗章疏
+  type: juan
+  level: 1
+hash: sha256:65a9a2261f554b8d99c47167afce4dd98f640d611e1fe0899169c5390d63b59b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
