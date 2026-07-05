@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0129_000.yaml, hash: 'sha256:9c0d926e0c7ca46bc6fe90f67127f0f76506eff31b6073d8020f017892183fd6'}
-  - {seq: 1, filename: KR6s0129_001.yaml, hash: 'sha256:9e3b8f69a1a7999363af302bbbecb5194f87bdfb541d0f74b61acc5de3557f58'}
+  - {seq: 1, filename: KR6s0129_001.yaml, hash: 'sha256:9ca2c609a4f8f7416a931670d6248f606f2680570f304c6354e2b1b16db0af16'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0129_001.markers.yaml, hash: 'sha256:a4f3e1cff5c35b7a803b96c593544a2b471755ae02a15a7206735408745e0de9'}
+  - {seq: 0, role: markers, filename: assets/KR6s0129_000.markers.yaml, hash: 'sha256:dcd8b930cd063a862d9e1384e6bccda9ef7aadafb953c453492be01ae14d0ddd'}
+  - {seq: 1, role: markers, filename: assets/KR6s0129_001.markers.yaml, hash: 'sha256:e717cb9433e09a8d45fda9c8cf8e8a4056b2e7478c2f8470e04fdf44887c7519'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 注進法相宗章疏
   type: juan
   level: 1
-hash: sha256:65a9a2261f554b8d99c47167afce4dd98f640d611e1fe0899169c5390d63b59b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cdc0a6c0a946bc75b7bf06c7f2a581069005b6e68cad9b4fa4e93683592047f9
